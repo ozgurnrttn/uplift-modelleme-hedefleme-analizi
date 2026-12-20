@@ -1,0 +1,240 @@
+{
+  "kaynak": "Kevin Hillstrom — MineThatData E-Mail Analytics and Data Mining Challenge (2008); üç kollu rastgeleleştirilmiş e-posta deneyi",
+  "klasor": "veri",
+  "dosya_bayt": 3964977,
+  "satir": 64000,
+  "sutun": 12,
+  "eksik_deger": {},
+  "sutunlar": {
+    "recency": {
+      "tip": "int64",
+      "essiz": 12
+    },
+    "history_segment": {
+      "tip": "str",
+      "essiz": 7
+    },
+    "history": {
+      "tip": "float64",
+      "essiz": 34833
+    },
+    "mens": {
+      "tip": "int64",
+      "essiz": 2
+    },
+    "womens": {
+      "tip": "int64",
+      "essiz": 2
+    },
+    "zip_code": {
+      "tip": "str",
+      "essiz": 3
+    },
+    "newbie": {
+      "tip": "int64",
+      "essiz": 2
+    },
+    "channel": {
+      "tip": "str",
+      "essiz": 3
+    },
+    "segment": {
+      "tip": "str",
+      "essiz": 3
+    },
+    "visit": {
+      "tip": "int64",
+      "essiz": 2
+    },
+    "conversion": {
+      "tip": "int64",
+      "essiz": 2
+    },
+    "spend": {
+      "tip": "float64",
+      "essiz": 429
+    }
+  },
+  "kollar": {
+    "Mens E-Mail": {
+      "n": 21307,
+      "pay": 0.3329,
+      "visit": 0.182757,
+      "conversion": 0.012531,
+      "spend": 1.422617
+    },
+    "No E-Mail": {
+      "n": 21306,
+      "pay": 0.3329,
+      "visit": 0.106167,
+      "conversion": 0.005726,
+      "spend": 0.652789
+    },
+    "Womens E-Mail": {
+      "n": 21387,
+      "pay": 0.3342,
+      "visit": 0.1514,
+      "conversion": 0.008837,
+      "spend": 1.077202
+    }
+  },
+  "randomizasyon_denetimi": {
+    "ki_kare": {
+      "zip_code": {
+        "chi2": 2.872,
+        "sd": 4,
+        "p": 0.5795,
+        "dengeli": true
+      },
+      "channel": {
+        "chi2": 3.632,
+        "sd": 4,
+        "p": 0.458,
+        "dengeli": true
+      },
+      "history_segment": {
+        "chi2": 13.153,
+        "sd": 12,
+        "p": 0.358,
+        "dengeli": true
+      },
+      "mens": {
+        "chi2": 0.796,
+        "sd": 2,
+        "p": 0.6717,
+        "dengeli": true
+      },
+      "womens": {
+        "chi2": 0.633,
+        "sd": 2,
+        "p": 0.7289,
+        "dengeli": true
+      },
+      "newbie": {
+        "chi2": 0.137,
+        "sd": 2,
+        "p": 0.9339,
+        "dengeli": true
+      }
+    },
+    "smd": {
+      "Mens E-Mail": {
+        "recency": {
+          "smd": 0.0068,
+          "dengeli": true
+        },
+        "history": {
+          "smd": 0.0076,
+          "dengeli": true
+        },
+        "mens": {
+          "smd": -0.0046,
+          "dengeli": true
+        },
+        "womens": {
+          "smd": 0.0076,
+          "dengeli": true
+        },
+        "newbie": {
+          "smd": -0.0009,
+          "dengeli": true
+        }
+      },
+      "Womens E-Mail": {
+        "recency": {
+          "smd": 0.0052,
+          "dengeli": true
+        },
+        "history": {
+          "smd": 0.0065,
+          "dengeli": true
+        },
+        "mens": {
+          "smd": -0.0086,
+          "dengeli": true
+        },
+        "womens": {
+          "smd": 0.0049,
+          "dengeli": true
+        },
+        "newbie": {
+          "smd": 0.0026,
+          "dengeli": true
+        }
+      }
+    },
+    "en_buyuk_mutlak_smd": 0.0086,
+    "en_dusuk_p": 0.358,
+    "sonuc": "Altı kategorik kovaryatta ki-kare testi en düşük p = 0.358, beş sürekli kovaryatta en büyük |SMD| = 0.0086 (eşik 0,1). Randomizasyon tutmuş; kollar arası fark nedensel olarak yorumlanabilir.",
+    "olcut_notu": "Kollar arası en büyük göreli pay sapması ölçülseydi %11,5 çıkar ve veri dengesiz görünürdü. O sapma history_segment'in en küçük dilimindeki (1 308 kişi, kol başına ~436) örnekleme gürültüsüdür. Göreli sapma küçük hücrelerde denge ölçütü olarak kullanılamaz."
+  },
+  "ortalama_etki": {
+    "Mens E-Mail": {
+      "visit": {
+        "kontrol": 0.106167,
+        "tedavi": 0.182757,
+        "fark": 0.07659,
+        "ci95": 0.006636,
+        "goreli": 0.7214,
+        "anlamli": true
+      },
+      "conversion": {
+        "kontrol": 0.005726,
+        "tedavi": 0.012531,
+        "fark": 0.006805,
+        "ci95": 0.001805,
+        "goreli": 1.1884,
+        "anlamli": true
+      },
+      "spend": {
+        "kontrol": 0.652789,
+        "tedavi": 1.422617,
+        "fark": 0.769827,
+        "ci95": 0.284683,
+        "goreli": 1.1793,
+        "anlamli": true
+      }
+    },
+    "Womens E-Mail": {
+      "visit": {
+        "kontrol": 0.106167,
+        "tedavi": 0.1514,
+        "fark": 0.045233,
+        "ci95": 0.00634,
+        "goreli": 0.4261,
+        "anlamli": true
+      },
+      "conversion": {
+        "kontrol": 0.005726,
+        "tedavi": 0.008837,
+        "fark": 0.003111,
+        "ci95": 0.001612,
+        "goreli": 0.5433,
+        "anlamli": true
+      },
+      "spend": {
+        "kontrol": 0.652789,
+        "tedavi": 1.077202,
+        "fark": 0.424412,
+        "ci95": 0.255452,
+        "goreli": 0.6502,
+        "anlamli": true
+      }
+    }
+  },
+  "seyreklik": {
+    "visit": {
+      "genel_oran": 0.146781,
+      "sifirdan_buyuk": 9394
+    },
+    "conversion": {
+      "genel_oran": 0.009031,
+      "sifirdan_buyuk": 578
+    },
+    "spend": {
+      "genel_oran": 1.050908,
+      "sifirdan_buyuk": 578
+    },
+    "not": "conversion yalnızca %0,6 düzeyinde; kişi düzeyinde etki tahmini bu seyreklikte çok gürültülü olur. Bu, raporun sınama bölümünün ana konusu."
+  }
+}

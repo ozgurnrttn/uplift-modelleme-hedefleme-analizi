@@ -1,0 +1,62 @@
+{
+  "ozellikler": [
+    "recency",
+    "history",
+    "mens",
+    "womens",
+    "newbie",
+    "zip_code",
+    "channel"
+  ],
+  "kategorik_kodlar": {
+    "zip_code": [
+      "Rural",
+      "Surburban",
+      "Urban"
+    ],
+    "channel": [
+      "Multichannel",
+      "Phone",
+      "Web"
+    ]
+  },
+  "disarida_birakilan": {
+    "history_segment": "history'nin kutulanmis hali, bilgi eklemiyor",
+    "spend": "sonuc degiskeni, ozellik degil"
+  },
+  "birincil_kol": "Mens E-Mail",
+  "yineleme_kol": "Womens E-Mail",
+  "kontrol": "No E-Mail",
+  "hedefler": {
+    "birincil": "visit",
+    "ikincil": "conversion"
+  },
+  "tohum": 42,
+  "test_pay": 0.5,
+  "bolunme": {
+    "birincil": {
+      "kol": "Mens E-Mail",
+      "n": 42613,
+      "egitim": 21306,
+      "test": 21307,
+      "egitim_tedavi_pay": 0.5,
+      "test_tedavi_pay": 0.5,
+      "egitim_visit": 0.14447,
+      "test_visit": 0.14446,
+      "test_tedavi_n": 10654,
+      "test_kontrol_n": 10653
+    },
+    "yineleme": {
+      "kol": "Womens E-Mail",
+      "n": 42693,
+      "egitim": 21346,
+      "test": 21347,
+      "egitim_tedavi_pay": 0.5009,
+      "test_tedavi_pay": 0.501,
+      "egitim_visit": 0.12883,
+      "test_visit": 0.12882,
+      "test_tedavi_n": 10694,
+      "test_kontrol_n": 10653
+    }
+  }
+}

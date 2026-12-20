@@ -1,0 +1,5335 @@
+{
+  "ayar": {
+    "max_iter": 200,
+    "learning_rate": 0.06,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 80,
+    "l2_regularization": 1.0,
+    "random_state": 42
+  },
+  "permutasyon": 2000,
+  "bootstrap": 1000,
+  "tohum": 42,
+  "karsilastirma": {
+    "birincil": {
+      "kol": "Mens E-Mail",
+      "test_n": 21307,
+      "hedef": {
+        "visit": {
+          "test_ate": 0.076581,
+          "model": {
+            "yanit": {
+              "qini_alan": 33.068004,
+              "egri_sonu": 815.89,
+              "ust_%10": 0.09974,
+              "ust_%30": 0.09171,
+              "ust_%50": 0.08327,
+              "alt_%30": 0.06336,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.04
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 12.32,
+                  "rastgele": 13.86
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 34.79,
+                  "rastgele": 27.69
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 58.36,
+                  "rastgele": 41.51
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 78.24,
+                  "rastgele": 55.33
+                },
+                {
+                  "pay": 0.0848,
+                  "qini": 99.65,
+                  "rastgele": 69.16
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 104.54,
+                  "rastgele": 82.98
+                },
+                {
+                  "pay": 0.1186,
+                  "qini": 131.43,
+                  "rastgele": 96.8
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 151.07,
+                  "rastgele": 110.63
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 180.02,
+                  "rastgele": 124.49
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 196.44,
+                  "rastgele": 138.31
+                },
+                {
+                  "pay": 0.1865,
+                  "qini": 208.68,
+                  "rastgele": 152.14
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 217.52,
+                  "rastgele": 165.96
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 230.9,
+                  "rastgele": 179.78
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 248.68,
+                  "rastgele": 193.61
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 261.87,
+                  "rastgele": 207.43
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 266.8,
+                  "rastgele": 221.25
+                },
+                {
+                  "pay": 0.2882,
+                  "qini": 271.82,
+                  "rastgele": 235.11
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 294.18,
+                  "rastgele": 248.94
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 309.71,
+                  "rastgele": 262.76
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 329.65,
+                  "rastgele": 276.59
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 342.39,
+                  "rastgele": 290.41
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 341.84,
+                  "rastgele": 304.23
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 348.72,
+                  "rastgele": 318.06
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 367.03,
+                  "rastgele": 331.88
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 381.7,
+                  "rastgele": 345.7
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 386.54,
+                  "rastgele": 359.56
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 399.44,
+                  "rastgele": 373.39
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 423.45,
+                  "rastgele": 387.21
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 437.35,
+                  "rastgele": 401.04
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 446.14,
+                  "rastgele": 414.86
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 473.03,
+                  "rastgele": 428.68
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 483.67,
+                  "rastgele": 442.51
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 511.2,
+                  "rastgele": 456.33
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 521.52,
+                  "rastgele": 470.19
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 539.35,
+                  "rastgele": 484.01
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 553.06,
+                  "rastgele": 497.84
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 566.86,
+                  "rastgele": 511.66
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 564.72,
+                  "rastgele": 525.49
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 572.6,
+                  "rastgele": 539.31
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 599.34,
+                  "rastgele": 553.13
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 609.44,
+                  "rastgele": 566.96
+                },
+                {
+                  "pay": 0.7118,
+                  "qini": 616.16,
+                  "rastgele": 580.78
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 632.15,
+                  "rastgele": 594.64
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 643.24,
+                  "rastgele": 608.46
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 649.87,
+                  "rastgele": 622.29
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 655.5,
+                  "rastgele": 636.11
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 667.15,
+                  "rastgele": 649.94
+                },
+                {
+                  "pay": 0.8135,
+                  "qini": 671.04,
+                  "rastgele": 663.76
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 684.61,
+                  "rastgele": 677.58
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 701.69,
+                  "rastgele": 691.41
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 715.73,
+                  "rastgele": 705.27
+                },
+                {
+                  "pay": 0.8814,
+                  "qini": 735.97,
+                  "rastgele": 719.09
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 755.24,
+                  "rastgele": 732.91
+                },
+                {
+                  "pay": 0.9152,
+                  "qini": 765.19,
+                  "rastgele": 746.74
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 771.92,
+                  "rastgele": 760.56
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 785.45,
+                  "rastgele": 774.38
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 795.16,
+                  "rastgele": 788.21
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 808.25,
+                  "rastgele": 802.03
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 815.89,
+                  "rastgele": 815.89
+                }
+              ]
+            },
+            "s_ogrenici": {
+              "qini_alan": -17.760801,
+              "egri_sonu": 815.89,
+              "ust_%10": 0.09049,
+              "ust_%30": 0.08008,
+              "ust_%50": 0.06978,
+              "alt_%30": 0.09106,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.04
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 21.93,
+                  "rastgele": 13.86
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 28.82,
+                  "rastgele": 27.69
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 42.84,
+                  "rastgele": 41.51
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 56.83,
+                  "rastgele": 55.33
+                },
+                {
+                  "pay": 0.0848,
+                  "qini": 81.12,
+                  "rastgele": 69.16
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 100.76,
+                  "rastgele": 82.98
+                },
+                {
+                  "pay": 0.1186,
+                  "qini": 136.9,
+                  "rastgele": 96.8
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 140.91,
+                  "rastgele": 110.63
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 151.62,
+                  "rastgele": 124.49
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 165.85,
+                  "rastgele": 138.31
+                },
+                {
+                  "pay": 0.1865,
+                  "qini": 175.21,
+                  "rastgele": 152.14
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 183.67,
+                  "rastgele": 165.96
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 195.19,
+                  "rastgele": 179.78
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 209.27,
+                  "rastgele": 193.61
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 223.04,
+                  "rastgele": 207.43
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 234.99,
+                  "rastgele": 221.25
+                },
+                {
+                  "pay": 0.2882,
+                  "qini": 247.37,
+                  "rastgele": 235.11
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 253.54,
+                  "rastgele": 248.94
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 272.0,
+                  "rastgele": 262.76
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 284.33,
+                  "rastgele": 276.59
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 288.21,
+                  "rastgele": 290.41
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 300.92,
+                  "rastgele": 304.23
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 304.79,
+                  "rastgele": 318.06
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 319.44,
+                  "rastgele": 331.88
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 318.58,
+                  "rastgele": 345.7
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 327.76,
+                  "rastgele": 359.56
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 337.88,
+                  "rastgele": 373.39
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 347.98,
+                  "rastgele": 387.21
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 362.51,
+                  "rastgele": 401.04
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 375.32,
+                  "rastgele": 414.86
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 383.76,
+                  "rastgele": 428.68
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 404.67,
+                  "rastgele": 442.51
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 417.48,
+                  "rastgele": 456.33
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 430.59,
+                  "rastgele": 470.19
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 441.12,
+                  "rastgele": 484.01
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 450.93,
+                  "rastgele": 497.84
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 469.58,
+                  "rastgele": 511.66
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 486.66,
+                  "rastgele": 525.49
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 499.5,
+                  "rastgele": 539.31
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 507.12,
+                  "rastgele": 553.13
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 515.88,
+                  "rastgele": 566.96
+                },
+                {
+                  "pay": 0.7118,
+                  "qini": 537.51,
+                  "rastgele": 580.78
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 541.65,
+                  "rastgele": 594.64
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 555.07,
+                  "rastgele": 608.46
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 574.63,
+                  "rastgele": 622.29
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 587.87,
+                  "rastgele": 636.11
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 603.49,
+                  "rastgele": 649.94
+                },
+                {
+                  "pay": 0.8135,
+                  "qini": 612.51,
+                  "rastgele": 663.76
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 638.38,
+                  "rastgele": 677.58
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 651.37,
+                  "rastgele": 691.41
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 669.32,
+                  "rastgele": 705.27
+                },
+                {
+                  "pay": 0.8814,
+                  "qini": 692.07,
+                  "rastgele": 719.09
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 703.93,
+                  "rastgele": 732.91
+                },
+                {
+                  "pay": 0.9152,
+                  "qini": 716.29,
+                  "rastgele": 746.74
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 728.86,
+                  "rastgele": 760.56
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 752.46,
+                  "rastgele": 774.38
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 771.64,
+                  "rastgele": 788.21
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 794.53,
+                  "rastgele": 802.03
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 815.89,
+                  "rastgele": 815.89
+                }
+              ]
+            },
+            "t_ogrenici": {
+              "qini_alan": 2.487683,
+              "egri_sonu": 815.89,
+              "ust_%10": 0.11243,
+              "ust_%30": 0.08652,
+              "ust_%50": 0.07462,
+              "alt_%30": 0.07769,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.04
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 14.35,
+                  "rastgele": 13.86
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 35.45,
+                  "rastgele": 27.69
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 54.23,
+                  "rastgele": 41.51
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 82.24,
+                  "rastgele": 55.33
+                },
+                {
+                  "pay": 0.0848,
+                  "qini": 107.61,
+                  "rastgele": 69.16
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 119.99,
+                  "rastgele": 82.98
+                },
+                {
+                  "pay": 0.1186,
+                  "qini": 133.68,
+                  "rastgele": 96.8
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 160.87,
+                  "rastgele": 110.63
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 177.75,
+                  "rastgele": 124.49
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 186.99,
+                  "rastgele": 138.31
+                },
+                {
+                  "pay": 0.1865,
+                  "qini": 192.04,
+                  "rastgele": 152.14
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 203.7,
+                  "rastgele": 165.96
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 218.85,
+                  "rastgele": 179.78
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 226.23,
+                  "rastgele": 193.61
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 249.27,
+                  "rastgele": 207.43
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 265.2,
+                  "rastgele": 221.25
+                },
+                {
+                  "pay": 0.2882,
+                  "qini": 275.59,
+                  "rastgele": 235.11
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 274.73,
+                  "rastgele": 248.94
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 285.22,
+                  "rastgele": 262.76
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 286.95,
+                  "rastgele": 276.59
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 289.97,
+                  "rastgele": 290.41
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 296.41,
+                  "rastgele": 304.23
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 300.01,
+                  "rastgele": 318.06
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 311.11,
+                  "rastgele": 331.88
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 320.65,
+                  "rastgele": 345.7
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 332.24,
+                  "rastgele": 359.56
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 355.33,
+                  "rastgele": 373.39
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 369.92,
+                  "rastgele": 387.21
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 381.56,
+                  "rastgele": 401.04
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 408.83,
+                  "rastgele": 414.86
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 415.6,
+                  "rastgele": 428.68
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 424.21,
+                  "rastgele": 442.51
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 430.11,
+                  "rastgele": 456.33
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 451.87,
+                  "rastgele": 470.19
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 469.21,
+                  "rastgele": 484.01
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 489.1,
+                  "rastgele": 497.84
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 498.38,
+                  "rastgele": 511.66
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 505.96,
+                  "rastgele": 525.49
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 525.65,
+                  "rastgele": 539.31
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 543.43,
+                  "rastgele": 553.13
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 564.7,
+                  "rastgele": 566.96
+                },
+                {
+                  "pay": 0.7118,
+                  "qini": 571.54,
+                  "rastgele": 580.78
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 571.02,
+                  "rastgele": 594.64
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 586.42,
+                  "rastgele": 608.46
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 596.95,
+                  "rastgele": 622.29
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 614.67,
+                  "rastgele": 636.11
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 630.88,
+                  "rastgele": 649.94
+                },
+                {
+                  "pay": 0.8135,
+                  "qini": 653.54,
+                  "rastgele": 663.76
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 674.05,
+                  "rastgele": 677.58
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 679.86,
+                  "rastgele": 691.41
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 693.57,
+                  "rastgele": 705.27
+                },
+                {
+                  "pay": 0.8814,
+                  "qini": 719.39,
+                  "rastgele": 719.09
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 731.85,
+                  "rastgele": 732.91
+                },
+                {
+                  "pay": 0.9152,
+                  "qini": 743.01,
+                  "rastgele": 746.74
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 744.18,
+                  "rastgele": 760.56
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 763.7,
+                  "rastgele": 774.38
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 776.82,
+                  "rastgele": 788.21
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 793.68,
+                  "rastgele": 802.03
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 815.89,
+                  "rastgele": 815.89
+                }
+              ]
+            },
+            "sinif_donusumu": {
+              "qini_alan": -8.249076,
+              "egri_sonu": 815.89,
+              "ust_%10": 0.09655,
+              "ust_%30": 0.07499,
+              "ust_%50": 0.07072,
+              "alt_%30": 0.08831,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.04
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 16.26,
+                  "rastgele": 13.86
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 37.64,
+                  "rastgele": 27.69
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 56.43,
+                  "rastgele": 41.51
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 76.23,
+                  "rastgele": 55.33
+                },
+                {
+                  "pay": 0.0848,
+                  "qini": 97.45,
+                  "rastgele": 69.16
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 104.87,
+                  "rastgele": 82.98
+                },
+                {
+                  "pay": 0.1186,
+                  "qini": 117.73,
+                  "rastgele": 96.8
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 132.93,
+                  "rastgele": 110.63
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 140.07,
+                  "rastgele": 124.49
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 147.03,
+                  "rastgele": 138.31
+                },
+                {
+                  "pay": 0.1865,
+                  "qini": 170.6,
+                  "rastgele": 152.14
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 183.13,
+                  "rastgele": 165.96
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 195.49,
+                  "rastgele": 179.78
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 207.09,
+                  "rastgele": 193.61
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 212.7,
+                  "rastgele": 207.43
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 222.87,
+                  "rastgele": 221.25
+                },
+                {
+                  "pay": 0.2882,
+                  "qini": 235.18,
+                  "rastgele": 235.11
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 252.35,
+                  "rastgele": 248.94
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 257.3,
+                  "rastgele": 262.76
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 271.14,
+                  "rastgele": 276.59
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 282.88,
+                  "rastgele": 290.41
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 297.41,
+                  "rastgele": 304.23
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 303.59,
+                  "rastgele": 318.06
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 308.52,
+                  "rastgele": 331.88
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 319.38,
+                  "rastgele": 345.7
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 336.16,
+                  "rastgele": 359.56
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 347.28,
+                  "rastgele": 373.39
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 356.97,
+                  "rastgele": 387.21
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 366.7,
+                  "rastgele": 401.04
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 386.55,
+                  "rastgele": 414.86
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 397.88,
+                  "rastgele": 428.68
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 421.3,
+                  "rastgele": 442.51
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 429.65,
+                  "rastgele": 456.33
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 456.41,
+                  "rastgele": 470.19
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 459.08,
+                  "rastgele": 484.01
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 469.16,
+                  "rastgele": 497.84
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 484.16,
+                  "rastgele": 511.66
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 503.11,
+                  "rastgele": 525.49
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 520.55,
+                  "rastgele": 539.31
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 518.3,
+                  "rastgele": 553.13
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 529.12,
+                  "rastgele": 566.96
+                },
+                {
+                  "pay": 0.7118,
+                  "qini": 540.99,
+                  "rastgele": 580.78
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 558.53,
+                  "rastgele": 594.64
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 573.61,
+                  "rastgele": 608.46
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 603.07,
+                  "rastgele": 622.29
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 622.04,
+                  "rastgele": 636.11
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 633.42,
+                  "rastgele": 649.94
+                },
+                {
+                  "pay": 0.8135,
+                  "qini": 656.27,
+                  "rastgele": 663.76
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 674.09,
+                  "rastgele": 677.58
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 678.4,
+                  "rastgele": 691.41
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 697.9,
+                  "rastgele": 705.27
+                },
+                {
+                  "pay": 0.8814,
+                  "qini": 712.47,
+                  "rastgele": 719.09
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 730.72,
+                  "rastgele": 732.91
+                },
+                {
+                  "pay": 0.9152,
+                  "qini": 744.55,
+                  "rastgele": 746.74
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 761.57,
+                  "rastgele": 760.56
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 774.94,
+                  "rastgele": 774.38
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 795.47,
+                  "rastgele": 788.21
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 798.74,
+                  "rastgele": 802.03
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 815.89,
+                  "rastgele": 815.89
+                }
+              ]
+            }
+          },
+          "bos_dagilim": {
+            "ortalama": -0.340176,
+            "ss": 14.695393,
+            "%95_ust": 23.095907,
+            "yuzdelikler": [
+              -52.703447,
+              -24.189706,
+              -19.213816,
+              -15.370506,
+              -12.903367,
+              -10.69409,
+              -8.16981,
+              -6.038055,
+              -4.121866,
+              -2.414044,
+              -0.182123,
+              1.902577,
+              3.464325,
+              5.80199,
+              7.573046,
+              9.866656,
+              12.221892,
+              15.004387,
+              18.151285,
+              23.095907,
+              54.609898
+            ]
+          },
+          "heterojenlik_sinamasi": {
+            "yanit": {
+              "qini_alan": 33.068004,
+              "p_degeri": 0.0095,
+              "anlamli": true,
+              "bootstrap_ci95": [
+                4.343313,
+                62.213748
+              ],
+              "ci_sifiri_iceriyor": false
+            },
+            "s_ogrenici": {
+              "qini_alan": -17.760801,
+              "p_degeri": 0.881,
+              "anlamli": false,
+              "bootstrap_ci95": [
+                -47.302486,
+                12.466846
+              ],
+              "ci_sifiri_iceriyor": true
+            },
+            "t_ogrenici": {
+              "qini_alan": 2.487683,
+              "p_degeri": 0.433,
+              "anlamli": false,
+              "bootstrap_ci95": [
+                -26.729751,
+                30.745202
+              ],
+              "ci_sifiri_iceriyor": true
+            },
+            "sinif_donusumu": {
+              "qini_alan": -8.249076,
+              "p_degeri": 0.7025,
+              "anlamli": false,
+              "bootstrap_ci95": [
+                -36.848431,
+                23.467099
+              ],
+              "ci_sifiri_iceriyor": true
+            }
+          },
+          "birincil_model": "t_ogrenici",
+          "birincil_sonuc": {
+            "qini_alan": 2.487683,
+            "p_degeri": 0.433,
+            "anlamli": false,
+            "bootstrap_ci95": [
+              -26.729751,
+              30.745202
+            ],
+            "ci_sifiri_iceriyor": true
+          },
+          "hicbir_model_anlamli_degil": false
+        },
+        "conversion": {
+          "test_ate": 0.006945,
+          "model": {
+            "yanit": {
+              "qini_alan": 0.148964,
+              "egri_sonu": 73.99,
+              "ust_%10": 0.00202,
+              "ust_%30": 0.00577,
+              "ust_%50": 0.00763,
+              "alt_%30": 0.00488,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.0
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 1.96,
+                  "rastgele": 1.26
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 1.96,
+                  "rastgele": 2.51
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 2.87,
+                  "rastgele": 3.76
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 3.01,
+                  "rastgele": 5.02
+                },
+                {
+                  "pay": 0.0848,
+                  "qini": 0.24,
+                  "rastgele": 6.27
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 2.07,
+                  "rastgele": 7.53
+                },
+                {
+                  "pay": 0.1186,
+                  "qini": 3.89,
+                  "rastgele": 8.78
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 7.08,
+                  "rastgele": 10.03
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 9.18,
+                  "rastgele": 11.29
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 13.09,
+                  "rastgele": 12.54
+                },
+                {
+                  "pay": 0.1865,
+                  "qini": 14.28,
+                  "rastgele": 13.8
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 14.09,
+                  "rastgele": 15.05
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 15.04,
+                  "rastgele": 16.3
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 15.06,
+                  "rastgele": 17.56
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 15.83,
+                  "rastgele": 18.81
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 15.74,
+                  "rastgele": 20.07
+                },
+                {
+                  "pay": 0.2882,
+                  "qini": 19.7,
+                  "rastgele": 21.32
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 18.77,
+                  "rastgele": 22.58
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 17.62,
+                  "rastgele": 23.83
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 17.49,
+                  "rastgele": 25.08
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 19.41,
+                  "rastgele": 26.34
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 22.31,
+                  "rastgele": 27.59
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 23.14,
+                  "rastgele": 28.84
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 21.1,
+                  "rastgele": 30.1
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 24.93,
+                  "rastgele": 31.35
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 29.85,
+                  "rastgele": 32.61
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 34.12,
+                  "rastgele": 33.86
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 39.23,
+                  "rastgele": 35.12
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 38.2,
+                  "rastgele": 36.37
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 41.09,
+                  "rastgele": 37.62
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 40.04,
+                  "rastgele": 38.88
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 43.33,
+                  "rastgele": 40.13
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 45.55,
+                  "rastgele": 41.38
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 46.35,
+                  "rastgele": 42.64
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 43.4,
+                  "rastgele": 43.9
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 44.54,
+                  "rastgele": 45.15
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 49.46,
+                  "rastgele": 46.4
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 50.44,
+                  "rastgele": 47.66
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 56.42,
+                  "rastgele": 48.91
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 56.3,
+                  "rastgele": 50.16
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 57.4,
+                  "rastgele": 51.42
+                },
+                {
+                  "pay": 0.7118,
+                  "qini": 59.59,
+                  "rastgele": 52.67
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 62.6,
+                  "rastgele": 53.93
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 63.82,
+                  "rastgele": 55.18
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 60.86,
+                  "rastgele": 56.44
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 60.91,
+                  "rastgele": 57.69
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 62.81,
+                  "rastgele": 58.94
+                },
+                {
+                  "pay": 0.8135,
+                  "qini": 64.73,
+                  "rastgele": 60.2
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 64.56,
+                  "rastgele": 61.45
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 66.59,
+                  "rastgele": 62.7
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 69.56,
+                  "rastgele": 63.96
+                },
+                {
+                  "pay": 0.8814,
+                  "qini": 70.7,
+                  "rastgele": 65.21
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 68.62,
+                  "rastgele": 66.47
+                },
+                {
+                  "pay": 0.9152,
+                  "qini": 66.83,
+                  "rastgele": 67.72
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 67.91,
+                  "rastgele": 68.98
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 69.74,
+                  "rastgele": 70.23
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 70.74,
+                  "rastgele": 71.48
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 69.88,
+                  "rastgele": 72.74
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 73.99,
+                  "rastgele": 73.99
+                }
+              ]
+            },
+            "s_ogrenici": {
+              "qini_alan": -4.854953,
+              "egri_sonu": 73.99,
+              "ust_%10": 0.00253,
+              "ust_%30": 0.00552,
+              "ust_%50": 0.00691,
+              "alt_%30": 0.00938,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.0
+                },
+                {
+                  "pay": 0.017,
+                  "qini": -1.26,
+                  "rastgele": 1.26
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": -1.34,
+                  "rastgele": 2.51
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": -1.52,
+                  "rastgele": 3.76
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": -2.83,
+                  "rastgele": 5.02
+                },
+                {
+                  "pay": 0.0848,
+                  "qini": -0.63,
+                  "rastgele": 6.27
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 2.7,
+                  "rastgele": 7.53
+                },
+                {
+                  "pay": 0.1186,
+                  "qini": 4.56,
+                  "rastgele": 8.78
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 4.57,
+                  "rastgele": 10.03
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 5.39,
+                  "rastgele": 11.29
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 6.48,
+                  "rastgele": 12.54
+                },
+                {
+                  "pay": 0.1865,
+                  "qini": 7.65,
+                  "rastgele": 13.8
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 11.66,
+                  "rastgele": 15.05
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 8.57,
+                  "rastgele": 16.3
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 7.77,
+                  "rastgele": 17.56
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 10.93,
+                  "rastgele": 18.81
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 13.82,
+                  "rastgele": 20.07
+                },
+                {
+                  "pay": 0.2882,
+                  "qini": 15.61,
+                  "rastgele": 21.32
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 15.67,
+                  "rastgele": 22.58
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 16.6,
+                  "rastgele": 23.83
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 20.7,
+                  "rastgele": 25.08
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 20.76,
+                  "rastgele": 26.34
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 23.15,
+                  "rastgele": 27.59
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 26.07,
+                  "rastgele": 28.84
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 27.06,
+                  "rastgele": 30.1
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 27.08,
+                  "rastgele": 31.35
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 29.9,
+                  "rastgele": 32.61
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 30.93,
+                  "rastgele": 33.86
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 33.0,
+                  "rastgele": 35.12
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 34.94,
+                  "rastgele": 36.37
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 36.88,
+                  "rastgele": 37.62
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 36.87,
+                  "rastgele": 38.88
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 37.86,
+                  "rastgele": 40.13
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 37.79,
+                  "rastgele": 41.38
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 38.78,
+                  "rastgele": 42.64
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 40.95,
+                  "rastgele": 43.9
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 41.06,
+                  "rastgele": 45.15
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 39.96,
+                  "rastgele": 46.4
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 41.94,
+                  "rastgele": 47.66
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 43.1,
+                  "rastgele": 48.91
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 43.97,
+                  "rastgele": 50.16
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 44.99,
+                  "rastgele": 51.42
+                },
+                {
+                  "pay": 0.7118,
+                  "qini": 44.94,
+                  "rastgele": 52.67
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 45.09,
+                  "rastgele": 53.93
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 44.98,
+                  "rastgele": 55.18
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 47.95,
+                  "rastgele": 56.44
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 51.03,
+                  "rastgele": 57.69
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 49.96,
+                  "rastgele": 58.94
+                },
+                {
+                  "pay": 0.8135,
+                  "qini": 53.02,
+                  "rastgele": 60.2
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 56.83,
+                  "rastgele": 61.45
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 57.84,
+                  "rastgele": 62.7
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 60.86,
+                  "rastgele": 63.96
+                },
+                {
+                  "pay": 0.8814,
+                  "qini": 59.97,
+                  "rastgele": 65.21
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 59.81,
+                  "rastgele": 66.47
+                },
+                {
+                  "pay": 0.9152,
+                  "qini": 61.79,
+                  "rastgele": 67.72
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 65.78,
+                  "rastgele": 68.98
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 67.93,
+                  "rastgele": 70.23
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 70.02,
+                  "rastgele": 71.48
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 72.05,
+                  "rastgele": 72.74
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 73.99,
+                  "rastgele": 73.99
+                }
+              ]
+            },
+            "t_ogrenici": {
+              "qini_alan": -0.184212,
+              "egri_sonu": 73.99,
+              "ust_%10": 0.00181,
+              "ust_%30": 0.00836,
+              "ust_%50": 0.00719,
+              "alt_%30": 0.00842,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.0
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 1.04,
+                  "rastgele": 1.26
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": -0.26,
+                  "rastgele": 2.51
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 1.76,
+                  "rastgele": 3.76
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 2.88,
+                  "rastgele": 5.02
+                },
+                {
+                  "pay": 0.0848,
+                  "qini": 0.95,
+                  "rastgele": 6.27
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 1.94,
+                  "rastgele": 7.53
+                },
+                {
+                  "pay": 0.1186,
+                  "qini": 2.08,
+                  "rastgele": 8.78
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 6.04,
+                  "rastgele": 10.03
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 7.92,
+                  "rastgele": 11.29
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 11.09,
+                  "rastgele": 12.54
+                },
+                {
+                  "pay": 0.1865,
+                  "qini": 12.84,
+                  "rastgele": 13.8
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 13.7,
+                  "rastgele": 15.05
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 15.59,
+                  "rastgele": 16.3
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 17.52,
+                  "rastgele": 17.56
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 18.23,
+                  "rastgele": 18.81
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 23.14,
+                  "rastgele": 20.07
+                },
+                {
+                  "pay": 0.2882,
+                  "qini": 25.26,
+                  "rastgele": 21.32
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 28.27,
+                  "rastgele": 22.58
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 26.08,
+                  "rastgele": 23.83
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 31.09,
+                  "rastgele": 25.08
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 32.99,
+                  "rastgele": 26.34
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 32.1,
+                  "rastgele": 27.59
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 34.04,
+                  "rastgele": 28.84
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 35.16,
+                  "rastgele": 30.1
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 35.39,
+                  "rastgele": 31.35
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 36.3,
+                  "rastgele": 32.61
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 35.38,
+                  "rastgele": 33.86
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 36.43,
+                  "rastgele": 35.12
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 36.56,
+                  "rastgele": 36.37
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 38.49,
+                  "rastgele": 37.62
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 40.46,
+                  "rastgele": 38.88
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 39.49,
+                  "rastgele": 40.13
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 40.34,
+                  "rastgele": 41.38
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 42.46,
+                  "rastgele": 42.64
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 44.51,
+                  "rastgele": 43.9
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 43.52,
+                  "rastgele": 45.15
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 43.47,
+                  "rastgele": 46.4
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 45.7,
+                  "rastgele": 47.66
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 45.75,
+                  "rastgele": 48.91
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 48.91,
+                  "rastgele": 50.16
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 47.03,
+                  "rastgele": 51.42
+                },
+                {
+                  "pay": 0.7118,
+                  "qini": 47.06,
+                  "rastgele": 52.67
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 50.95,
+                  "rastgele": 53.93
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 54.09,
+                  "rastgele": 55.18
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 55.09,
+                  "rastgele": 56.44
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 57.0,
+                  "rastgele": 57.69
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 60.93,
+                  "rastgele": 58.94
+                },
+                {
+                  "pay": 0.8135,
+                  "qini": 61.98,
+                  "rastgele": 60.2
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 62.9,
+                  "rastgele": 61.45
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 62.88,
+                  "rastgele": 62.7
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 63.23,
+                  "rastgele": 63.96
+                },
+                {
+                  "pay": 0.8814,
+                  "qini": 66.4,
+                  "rastgele": 65.21
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 66.46,
+                  "rastgele": 66.47
+                },
+                {
+                  "pay": 0.9152,
+                  "qini": 64.26,
+                  "rastgele": 67.72
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 66.23,
+                  "rastgele": 68.98
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 73.07,
+                  "rastgele": 70.23
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 72.1,
+                  "rastgele": 71.48
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 71.24,
+                  "rastgele": 72.74
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 73.99,
+                  "rastgele": 73.99
+                }
+              ]
+            },
+            "sinif_donusumu": {
+              "qini_alan": -4.9754,
+              "egri_sonu": 73.99,
+              "ust_%10": 0.00473,
+              "ust_%30": 0.00473,
+              "ust_%50": 0.00608,
+              "alt_%30": 0.00791,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.0
+                },
+                {
+                  "pay": 0.017,
+                  "qini": -2.46,
+                  "rastgele": 1.26
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": -2.67,
+                  "rastgele": 2.51
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": -0.78,
+                  "rastgele": 3.76
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 2.2,
+                  "rastgele": 5.02
+                },
+                {
+                  "pay": 0.0848,
+                  "qini": 5.14,
+                  "rastgele": 6.27
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 5.07,
+                  "rastgele": 7.53
+                },
+                {
+                  "pay": 0.1186,
+                  "qini": 8.03,
+                  "rastgele": 8.78
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 8.34,
+                  "rastgele": 10.03
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 8.54,
+                  "rastgele": 11.29
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 10.45,
+                  "rastgele": 12.54
+                },
+                {
+                  "pay": 0.1865,
+                  "qini": 13.34,
+                  "rastgele": 13.8
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 13.0,
+                  "rastgele": 15.05
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 11.95,
+                  "rastgele": 16.3
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 11.89,
+                  "rastgele": 17.56
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 11.08,
+                  "rastgele": 18.81
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 10.13,
+                  "rastgele": 20.07
+                },
+                {
+                  "pay": 0.2882,
+                  "qini": 10.05,
+                  "rastgele": 21.32
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 15.01,
+                  "rastgele": 22.58
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 20.01,
+                  "rastgele": 23.83
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 21.97,
+                  "rastgele": 25.08
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 17.82,
+                  "rastgele": 26.34
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 18.68,
+                  "rastgele": 27.59
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 18.8,
+                  "rastgele": 28.84
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 23.85,
+                  "rastgele": 30.1
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 28.78,
+                  "rastgele": 31.35
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 26.45,
+                  "rastgele": 32.61
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 28.58,
+                  "rastgele": 33.86
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 28.54,
+                  "rastgele": 35.12
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 30.62,
+                  "rastgele": 36.37
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 34.44,
+                  "rastgele": 37.62
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 34.55,
+                  "rastgele": 38.88
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 34.55,
+                  "rastgele": 40.13
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 36.67,
+                  "rastgele": 41.38
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 38.72,
+                  "rastgele": 42.64
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 37.05,
+                  "rastgele": 43.9
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 37.91,
+                  "rastgele": 45.15
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 39.94,
+                  "rastgele": 46.4
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 42.89,
+                  "rastgele": 47.66
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 43.91,
+                  "rastgele": 48.91
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 46.96,
+                  "rastgele": 50.16
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 49.84,
+                  "rastgele": 51.42
+                },
+                {
+                  "pay": 0.7118,
+                  "qini": 48.78,
+                  "rastgele": 52.67
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 49.89,
+                  "rastgele": 53.93
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 50.0,
+                  "rastgele": 55.18
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 50.8,
+                  "rastgele": 56.44
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 49.97,
+                  "rastgele": 57.69
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 52.8,
+                  "rastgele": 58.94
+                },
+                {
+                  "pay": 0.8135,
+                  "qini": 51.71,
+                  "rastgele": 60.2
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 52.61,
+                  "rastgele": 61.45
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 56.64,
+                  "rastgele": 62.7
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 58.74,
+                  "rastgele": 63.96
+                },
+                {
+                  "pay": 0.8814,
+                  "qini": 59.98,
+                  "rastgele": 65.21
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 60.16,
+                  "rastgele": 66.47
+                },
+                {
+                  "pay": 0.9152,
+                  "qini": 60.07,
+                  "rastgele": 67.72
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 63.94,
+                  "rastgele": 68.98
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 66.04,
+                  "rastgele": 70.23
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 67.1,
+                  "rastgele": 71.48
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 70.07,
+                  "rastgele": 72.74
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 73.99,
+                  "rastgele": 73.99
+                }
+              ]
+            }
+          },
+          "bos_dagilim": {
+            "ortalama": -0.064722,
+            "ss": 4.144734,
+            "%95_ust": 6.955871,
+            "yuzdelikler": [
+              -13.931761,
+              -6.827145,
+              -5.457052,
+              -4.345776,
+              -3.455563,
+              -2.864352,
+              -2.277067,
+              -1.761978,
+              -1.158923,
+              -0.734566,
+              -0.119401,
+              0.37228,
+              0.917688,
+              1.551163,
+              2.198195,
+              2.82246,
+              3.464991,
+              4.221064,
+              5.182555,
+              6.955871,
+              18.688657
+            ]
+          },
+          "heterojenlik_sinamasi": {
+            "yanit": {
+              "qini_alan": 0.148964,
+              "p_degeri": 0.4715,
+              "anlamli": false,
+              "bootstrap_ci95": [
+                -7.668112,
+                8.083342
+              ],
+              "ci_sifiri_iceriyor": true
+            },
+            "s_ogrenici": {
+              "qini_alan": -4.854953,
+              "p_degeri": 0.87,
+              "anlamli": false,
+              "bootstrap_ci95": [
+                -13.484291,
+                3.550954
+              ],
+              "ci_sifiri_iceriyor": true
+            },
+            "t_ogrenici": {
+              "qini_alan": -0.184212,
+              "p_degeri": 0.5065,
+              "anlamli": false,
+              "bootstrap_ci95": [
+                -9.543103,
+                8.235384
+              ],
+              "ci_sifiri_iceriyor": true
+            },
+            "sinif_donusumu": {
+              "qini_alan": -4.9754,
+              "p_degeri": 0.8765,
+              "anlamli": false,
+              "bootstrap_ci95": [
+                -13.815482,
+                3.001435
+              ],
+              "ci_sifiri_iceriyor": true
+            }
+          },
+          "birincil_model": "t_ogrenici",
+          "birincil_sonuc": {
+            "qini_alan": -0.184212,
+            "p_degeri": 0.5065,
+            "anlamli": false,
+            "bootstrap_ci95": [
+              -9.543103,
+              8.235384
+            ],
+            "ci_sifiri_iceriyor": true
+          },
+          "hicbir_model_anlamli_degil": true
+        }
+      }
+    },
+    "yineleme": {
+      "kol": "Womens E-Mail",
+      "test_n": 21347,
+      "hedef": {
+        "visit": {
+          "test_ate": 0.045226,
+          "model": {
+            "yanit": {
+              "qini_alan": 53.819287,
+              "egri_sonu": 483.65,
+              "ust_%10": 0.09125,
+              "ust_%30": 0.07935,
+              "ust_%50": 0.06063,
+              "alt_%30": 0.03686,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.02
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 18.0,
+                  "rastgele": 8.2
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 28.3,
+                  "rastgele": 16.4
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 35.41,
+                  "rastgele": 24.6
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 62.38,
+                  "rastgele": 32.81
+                },
+                {
+                  "pay": 0.0847,
+                  "qini": 82.16,
+                  "rastgele": 40.99
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 99.49,
+                  "rastgele": 49.19
+                },
+                {
+                  "pay": 0.1187,
+                  "qini": 114.45,
+                  "rastgele": 57.39
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 135.52,
+                  "rastgele": 65.59
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 143.09,
+                  "rastgele": 73.79
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 158.45,
+                  "rastgele": 81.97
+                },
+                {
+                  "pay": 0.1864,
+                  "qini": 165.27,
+                  "rastgele": 90.17
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 170.64,
+                  "rastgele": 98.37
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 181.06,
+                  "rastgele": 106.58
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 200.57,
+                  "rastgele": 114.78
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 211.4,
+                  "rastgele": 122.96
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 226.18,
+                  "rastgele": 131.16
+                },
+                {
+                  "pay": 0.2881,
+                  "qini": 247.58,
+                  "rastgele": 139.36
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 255.82,
+                  "rastgele": 147.56
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 251.95,
+                  "rastgele": 155.76
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 267.44,
+                  "rastgele": 163.94
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 269.97,
+                  "rastgele": 172.14
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 276.22,
+                  "rastgele": 180.35
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 284.1,
+                  "rastgele": 188.55
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 287.86,
+                  "rastgele": 196.75
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 295.01,
+                  "rastgele": 204.93
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 295.1,
+                  "rastgele": 213.13
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 308.79,
+                  "rastgele": 221.33
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 322.26,
+                  "rastgele": 229.53
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 323.19,
+                  "rastgele": 237.73
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 323.19,
+                  "rastgele": 245.91
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 332.64,
+                  "rastgele": 254.11
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 344.71,
+                  "rastgele": 262.32
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 347.19,
+                  "rastgele": 270.52
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 357.41,
+                  "rastgele": 278.72
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 350.36,
+                  "rastgele": 286.9
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 357.11,
+                  "rastgele": 295.1
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 360.69,
+                  "rastgele": 303.3
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 362.94,
+                  "rastgele": 311.5
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 363.75,
+                  "rastgele": 319.71
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 357.77,
+                  "rastgele": 327.88
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 361.23,
+                  "rastgele": 336.09
+                },
+                {
+                  "pay": 0.7119,
+                  "qini": 357.96,
+                  "rastgele": 344.29
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 373.79,
+                  "rastgele": 352.49
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 381.18,
+                  "rastgele": 360.69
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 389.66,
+                  "rastgele": 368.87
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 388.44,
+                  "rastgele": 377.07
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 407.26,
+                  "rastgele": 385.27
+                },
+                {
+                  "pay": 0.8136,
+                  "qini": 418.06,
+                  "rastgele": 393.47
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 431.75,
+                  "rastgele": 401.68
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 437.83,
+                  "rastgele": 409.86
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 442.14,
+                  "rastgele": 418.06
+                },
+                {
+                  "pay": 0.8813,
+                  "qini": 444.31,
+                  "rastgele": 426.26
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 453.04,
+                  "rastgele": 434.46
+                },
+                {
+                  "pay": 0.9153,
+                  "qini": 458.84,
+                  "rastgele": 442.66
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 465.53,
+                  "rastgele": 450.84
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 469.35,
+                  "rastgele": 459.04
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 477.42,
+                  "rastgele": 467.24
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 479.91,
+                  "rastgele": 475.45
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 483.65,
+                  "rastgele": 483.65
+                }
+              ]
+            },
+            "s_ogrenici": {
+              "qini_alan": 77.329395,
+              "egri_sonu": 483.65,
+              "ust_%10": 0.08312,
+              "ust_%30": 0.07226,
+              "ust_%50": 0.06963,
+              "alt_%30": 0.01398,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 1.0,
+                  "rastgele": 0.02
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 4.66,
+                  "rastgele": 8.2
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 30.72,
+                  "rastgele": 16.4
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 44.92,
+                  "rastgele": 24.6
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 61.69,
+                  "rastgele": 32.81
+                },
+                {
+                  "pay": 0.0847,
+                  "qini": 80.88,
+                  "rastgele": 40.99
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 90.14,
+                  "rastgele": 49.19
+                },
+                {
+                  "pay": 0.1187,
+                  "qini": 95.68,
+                  "rastgele": 57.39
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 104.55,
+                  "rastgele": 65.59
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 122.03,
+                  "rastgele": 73.79
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 126.45,
+                  "rastgele": 81.97
+                },
+                {
+                  "pay": 0.1864,
+                  "qini": 140.25,
+                  "rastgele": 90.17
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 152.74,
+                  "rastgele": 98.37
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 177.97,
+                  "rastgele": 106.58
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 199.26,
+                  "rastgele": 114.78
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 208.68,
+                  "rastgele": 122.96
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 210.43,
+                  "rastgele": 131.16
+                },
+                {
+                  "pay": 0.2881,
+                  "qini": 227.96,
+                  "rastgele": 139.36
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 238.9,
+                  "rastgele": 147.56
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 249.98,
+                  "rastgele": 155.76
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 277.24,
+                  "rastgele": 163.94
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 294.87,
+                  "rastgele": 172.14
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 291.76,
+                  "rastgele": 180.35
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 297.11,
+                  "rastgele": 188.55
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 308.63,
+                  "rastgele": 196.75
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 308.47,
+                  "rastgele": 204.93
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 322.21,
+                  "rastgele": 213.13
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 342.6,
+                  "rastgele": 221.33
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 359.68,
+                  "rastgele": 229.53
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 365.22,
+                  "rastgele": 237.73
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 379.5,
+                  "rastgele": 245.91
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 388.22,
+                  "rastgele": 254.11
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 389.91,
+                  "rastgele": 262.32
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 400.65,
+                  "rastgele": 270.52
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 413.11,
+                  "rastgele": 278.72
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 419.76,
+                  "rastgele": 286.9
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 428.85,
+                  "rastgele": 295.1
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 423.47,
+                  "rastgele": 303.3
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 421.26,
+                  "rastgele": 311.5
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 434.79,
+                  "rastgele": 319.71
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 433.84,
+                  "rastgele": 327.88
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 441.11,
+                  "rastgele": 336.09
+                },
+                {
+                  "pay": 0.7119,
+                  "qini": 442.58,
+                  "rastgele": 344.29
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 443.71,
+                  "rastgele": 352.49
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 452.18,
+                  "rastgele": 360.69
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 464.67,
+                  "rastgele": 368.87
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 458.72,
+                  "rastgele": 377.07
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 457.19,
+                  "rastgele": 385.27
+                },
+                {
+                  "pay": 0.8136,
+                  "qini": 460.27,
+                  "rastgele": 393.47
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 456.68,
+                  "rastgele": 401.68
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 465.38,
+                  "rastgele": 409.86
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 464.22,
+                  "rastgele": 418.06
+                },
+                {
+                  "pay": 0.8813,
+                  "qini": 466.04,
+                  "rastgele": 426.26
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 468.33,
+                  "rastgele": 434.46
+                },
+                {
+                  "pay": 0.9153,
+                  "qini": 470.61,
+                  "rastgele": 442.66
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 469.57,
+                  "rastgele": 450.84
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 477.64,
+                  "rastgele": 459.04
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 481.6,
+                  "rastgele": 467.24
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 478.08,
+                  "rastgele": 475.45
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 483.65,
+                  "rastgele": 483.65
+                }
+              ]
+            },
+            "t_ogrenici": {
+              "qini_alan": 80.163766,
+              "egri_sonu": 483.65,
+              "ust_%10": 0.08068,
+              "ust_%30": 0.08014,
+              "ust_%50": 0.07151,
+              "alt_%30": 0.01499,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.02
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 15.5,
+                  "rastgele": 8.2
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 36.52,
+                  "rastgele": 16.4
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 51.12,
+                  "rastgele": 24.6
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 74.12,
+                  "rastgele": 32.81
+                },
+                {
+                  "pay": 0.0847,
+                  "qini": 83.86,
+                  "rastgele": 40.99
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 91.86,
+                  "rastgele": 49.19
+                },
+                {
+                  "pay": 0.1187,
+                  "qini": 110.7,
+                  "rastgele": 57.39
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 121.77,
+                  "rastgele": 65.59
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 138.77,
+                  "rastgele": 73.79
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 164.0,
+                  "rastgele": 81.97
+                },
+                {
+                  "pay": 0.1864,
+                  "qini": 178.4,
+                  "rastgele": 90.17
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 184.4,
+                  "rastgele": 98.37
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 197.78,
+                  "rastgele": 106.58
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 208.08,
+                  "rastgele": 114.78
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 214.51,
+                  "rastgele": 122.96
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 225.75,
+                  "rastgele": 131.16
+                },
+                {
+                  "pay": 0.2881,
+                  "qini": 250.78,
+                  "rastgele": 139.36
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 259.2,
+                  "rastgele": 147.56
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 286.31,
+                  "rastgele": 155.76
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 298.91,
+                  "rastgele": 163.94
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 310.53,
+                  "rastgele": 172.14
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 311.83,
+                  "rastgele": 180.35
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 311.27,
+                  "rastgele": 188.55
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 325.09,
+                  "rastgele": 196.75
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 336.05,
+                  "rastgele": 204.93
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 341.61,
+                  "rastgele": 213.13
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 347.13,
+                  "rastgele": 221.33
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 365.68,
+                  "rastgele": 229.53
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 377.87,
+                  "rastgele": 237.73
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 387.75,
+                  "rastgele": 245.91
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 395.13,
+                  "rastgele": 254.11
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 401.0,
+                  "rastgele": 262.32
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 409.84,
+                  "rastgele": 270.52
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 412.14,
+                  "rastgele": 278.72
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 412.06,
+                  "rastgele": 286.9
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 413.08,
+                  "rastgele": 295.1
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 428.24,
+                  "rastgele": 303.3
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 424.3,
+                  "rastgele": 311.5
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 430.32,
+                  "rastgele": 319.71
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 431.48,
+                  "rastgele": 327.88
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 430.49,
+                  "rastgele": 336.09
+                },
+                {
+                  "pay": 0.7119,
+                  "qini": 437.09,
+                  "rastgele": 344.29
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 436.7,
+                  "rastgele": 352.49
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 433.65,
+                  "rastgele": 360.69
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 424.78,
+                  "rastgele": 368.87
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 427.78,
+                  "rastgele": 377.07
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 435.67,
+                  "rastgele": 385.27
+                },
+                {
+                  "pay": 0.8136,
+                  "qini": 439.94,
+                  "rastgele": 393.47
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 432.16,
+                  "rastgele": 401.68
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 437.84,
+                  "rastgele": 409.86
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 435.84,
+                  "rastgele": 418.06
+                },
+                {
+                  "pay": 0.8813,
+                  "qini": 443.61,
+                  "rastgele": 426.26
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 451.98,
+                  "rastgele": 434.46
+                },
+                {
+                  "pay": 0.9153,
+                  "qini": 449.26,
+                  "rastgele": 442.66
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 454.52,
+                  "rastgele": 450.84
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 457.69,
+                  "rastgele": 459.04
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 463.75,
+                  "rastgele": 467.24
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 484.69,
+                  "rastgele": 475.45
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 483.65,
+                  "rastgele": 483.65
+                }
+              ]
+            },
+            "sinif_donusumu": {
+              "qini_alan": 71.990447,
+              "egri_sonu": 483.65,
+              "ust_%10": 0.05896,
+              "ust_%30": 0.06335,
+              "ust_%50": 0.07008,
+              "alt_%30": 0.01304,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.02
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 15.87,
+                  "rastgele": 8.2
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 22.65,
+                  "rastgele": 16.4
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 38.99,
+                  "rastgele": 24.6
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 46.57,
+                  "rastgele": 32.81
+                },
+                {
+                  "pay": 0.0847,
+                  "qini": 56.69,
+                  "rastgele": 40.99
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 62.08,
+                  "rastgele": 49.19
+                },
+                {
+                  "pay": 0.1187,
+                  "qini": 77.03,
+                  "rastgele": 57.39
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 84.89,
+                  "rastgele": 65.59
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 98.32,
+                  "rastgele": 73.79
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 115.51,
+                  "rastgele": 81.97
+                },
+                {
+                  "pay": 0.1864,
+                  "qini": 127.67,
+                  "rastgele": 90.17
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 141.74,
+                  "rastgele": 98.37
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 158.0,
+                  "rastgele": 106.58
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 167.73,
+                  "rastgele": 114.78
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 174.71,
+                  "rastgele": 122.96
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 184.51,
+                  "rastgele": 131.16
+                },
+                {
+                  "pay": 0.2881,
+                  "qini": 193.68,
+                  "rastgele": 139.36
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 208.8,
+                  "rastgele": 147.56
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 228.03,
+                  "rastgele": 155.76
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 239.21,
+                  "rastgele": 163.94
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 261.82,
+                  "rastgele": 172.14
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 272.78,
+                  "rastgele": 180.35
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 286.28,
+                  "rastgele": 188.55
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 302.57,
+                  "rastgele": 196.75
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 309.11,
+                  "rastgele": 204.93
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 328.52,
+                  "rastgele": 213.13
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 342.19,
+                  "rastgele": 221.33
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 353.99,
+                  "rastgele": 229.53
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 367.08,
+                  "rastgele": 237.73
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 380.58,
+                  "rastgele": 245.91
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 399.78,
+                  "rastgele": 254.11
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 404.63,
+                  "rastgele": 262.32
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 416.38,
+                  "rastgele": 270.52
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 406.56,
+                  "rastgele": 278.72
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 406.79,
+                  "rastgele": 286.9
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 411.01,
+                  "rastgele": 295.1
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 407.19,
+                  "rastgele": 303.3
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 425.86,
+                  "rastgele": 311.5
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 425.03,
+                  "rastgele": 319.71
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 424.76,
+                  "rastgele": 327.88
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 440.23,
+                  "rastgele": 336.09
+                },
+                {
+                  "pay": 0.7119,
+                  "qini": 458.96,
+                  "rastgele": 344.29
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 472.12,
+                  "rastgele": 352.49
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 475.96,
+                  "rastgele": 360.69
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 480.85,
+                  "rastgele": 368.87
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 483.27,
+                  "rastgele": 377.07
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 475.38,
+                  "rastgele": 385.27
+                },
+                {
+                  "pay": 0.8136,
+                  "qini": 470.03,
+                  "rastgele": 393.47
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 477.17,
+                  "rastgele": 401.68
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 482.12,
+                  "rastgele": 409.86
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 468.6,
+                  "rastgele": 418.06
+                },
+                {
+                  "pay": 0.8813,
+                  "qini": 473.17,
+                  "rastgele": 426.26
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 469.78,
+                  "rastgele": 434.46
+                },
+                {
+                  "pay": 0.9153,
+                  "qini": 470.65,
+                  "rastgele": 442.66
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 470.82,
+                  "rastgele": 450.84
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 468.68,
+                  "rastgele": 459.04
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 473.62,
+                  "rastgele": 467.24
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 480.71,
+                  "rastgele": 475.45
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 483.65,
+                  "rastgele": 483.65
+                }
+              ]
+            }
+          },
+          "bos_dagilim": {
+            "ortalama": 0.144009,
+            "ss": 13.987237,
+            "%95_ust": 23.283623,
+            "yuzdelikler": [
+              -44.181042,
+              -23.153258,
+              -18.095343,
+              -14.384152,
+              -11.601983,
+              -9.531085,
+              -7.239009,
+              -5.241269,
+              -3.414877,
+              -1.486418,
+              0.285759,
+              1.940425,
+              3.84864,
+              5.676081,
+              7.529786,
+              9.805263,
+              12.159277,
+              14.67458,
+              18.160885,
+              23.283623,
+              43.764807
+            ]
+          },
+          "heterojenlik_sinamasi": {
+            "yanit": {
+              "qini_alan": 53.819287,
+              "p_degeri": 0.0,
+              "anlamli": true,
+              "bootstrap_ci95": [
+                24.553003,
+                81.451537
+              ],
+              "ci_sifiri_iceriyor": false
+            },
+            "s_ogrenici": {
+              "qini_alan": 77.329395,
+              "p_degeri": 0.0,
+              "anlamli": true,
+              "bootstrap_ci95": [
+                47.752312,
+                104.109499
+              ],
+              "ci_sifiri_iceriyor": false
+            },
+            "t_ogrenici": {
+              "qini_alan": 80.163766,
+              "p_degeri": 0.0,
+              "anlamli": true,
+              "bootstrap_ci95": [
+                53.240213,
+                107.075755
+              ],
+              "ci_sifiri_iceriyor": false
+            },
+            "sinif_donusumu": {
+              "qini_alan": 71.990447,
+              "p_degeri": 0.0,
+              "anlamli": true,
+              "bootstrap_ci95": [
+                47.180294,
+                100.11271
+              ],
+              "ci_sifiri_iceriyor": false
+            }
+          },
+          "birincil_model": "t_ogrenici",
+          "birincil_sonuc": {
+            "qini_alan": 80.163766,
+            "p_degeri": 0.0,
+            "anlamli": true,
+            "bootstrap_ci95": [
+              53.240213,
+              107.075755
+            ],
+            "ci_sifiri_iceriyor": false
+          },
+          "hicbir_model_anlamli_degil": false
+        },
+        "conversion": {
+          "test_ate": 0.003437,
+          "model": {
+            "yanit": {
+              "qini_alan": -0.790977,
+              "egri_sonu": 36.75,
+              "ust_%10": 0.00754,
+              "ust_%30": 0.0024,
+              "ust_%50": 0.00326,
+              "alt_%30": 0.00491,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.0
+                },
+                {
+                  "pay": 0.017,
+                  "qini": -0.02,
+                  "rastgele": 0.62
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 1.87,
+                  "rastgele": 1.25
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 4.89,
+                  "rastgele": 1.87
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 5.73,
+                  "rastgele": 2.49
+                },
+                {
+                  "pay": 0.0847,
+                  "qini": 7.74,
+                  "rastgele": 3.11
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 9.47,
+                  "rastgele": 3.74
+                },
+                {
+                  "pay": 0.1187,
+                  "qini": 10.46,
+                  "rastgele": 4.36
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 12.21,
+                  "rastgele": 4.98
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 11.29,
+                  "rastgele": 5.61
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 9.35,
+                  "rastgele": 6.23
+                },
+                {
+                  "pay": 0.1864,
+                  "qini": 8.33,
+                  "rastgele": 6.85
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 7.29,
+                  "rastgele": 7.48
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 9.29,
+                  "rastgele": 8.1
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 7.33,
+                  "rastgele": 8.72
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 6.45,
+                  "rastgele": 9.34
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 8.37,
+                  "rastgele": 9.97
+                },
+                {
+                  "pay": 0.2881,
+                  "qini": 8.6,
+                  "rastgele": 10.59
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 7.81,
+                  "rastgele": 11.21
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 9.79,
+                  "rastgele": 11.84
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 9.73,
+                  "rastgele": 12.46
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 13.55,
+                  "rastgele": 13.08
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 13.26,
+                  "rastgele": 13.7
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 16.28,
+                  "rastgele": 14.33
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 18.24,
+                  "rastgele": 14.95
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 16.25,
+                  "rastgele": 15.57
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 15.26,
+                  "rastgele": 16.2
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 17.27,
+                  "rastgele": 16.82
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 20.36,
+                  "rastgele": 17.44
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 19.45,
+                  "rastgele": 18.07
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 18.56,
+                  "rastgele": 18.69
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 17.68,
+                  "rastgele": 19.31
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 17.62,
+                  "rastgele": 19.93
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 19.54,
+                  "rastgele": 20.56
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 16.62,
+                  "rastgele": 21.18
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 18.59,
+                  "rastgele": 21.8
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 18.78,
+                  "rastgele": 22.43
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 17.85,
+                  "rastgele": 23.05
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 15.91,
+                  "rastgele": 23.67
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 17.99,
+                  "rastgele": 24.3
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 19.21,
+                  "rastgele": 24.92
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 21.13,
+                  "rastgele": 25.54
+                },
+                {
+                  "pay": 0.7119,
+                  "qini": 20.87,
+                  "rastgele": 26.16
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 20.81,
+                  "rastgele": 26.79
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 20.9,
+                  "rastgele": 27.41
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 22.85,
+                  "rastgele": 28.03
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 22.94,
+                  "rastgele": 28.65
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 24.69,
+                  "rastgele": 29.28
+                },
+                {
+                  "pay": 0.8136,
+                  "qini": 24.6,
+                  "rastgele": 29.9
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 27.6,
+                  "rastgele": 30.52
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 29.55,
+                  "rastgele": 31.15
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 31.52,
+                  "rastgele": 31.77
+                },
+                {
+                  "pay": 0.8813,
+                  "qini": 33.5,
+                  "rastgele": 32.39
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 35.41,
+                  "rastgele": 33.02
+                },
+                {
+                  "pay": 0.9153,
+                  "qini": 37.55,
+                  "rastgele": 33.64
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 34.64,
+                  "rastgele": 34.26
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 34.77,
+                  "rastgele": 34.88
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 35.7,
+                  "rastgele": 35.51
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 34.73,
+                  "rastgele": 36.13
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 36.75,
+                  "rastgele": 36.75
+                }
+              ]
+            },
+            "s_ogrenici": {
+              "qini_alan": 2.895716,
+              "egri_sonu": 36.75,
+              "ust_%10": 0.00433,
+              "ust_%30": 0.00486,
+              "ust_%50": 0.00349,
+              "alt_%30": 0.00253,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.0
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 1.0,
+                  "rastgele": 0.62
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 0.98,
+                  "rastgele": 1.25
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 2.04,
+                  "rastgele": 1.87
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 1.84,
+                  "rastgele": 2.49
+                },
+                {
+                  "pay": 0.0847,
+                  "qini": 3.77,
+                  "rastgele": 3.11
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 4.77,
+                  "rastgele": 3.74
+                },
+                {
+                  "pay": 0.1187,
+                  "qini": 6.88,
+                  "rastgele": 4.36
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 6.72,
+                  "rastgele": 4.98
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 7.66,
+                  "rastgele": 5.61
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 5.4,
+                  "rastgele": 6.23
+                },
+                {
+                  "pay": 0.1864,
+                  "qini": 8.39,
+                  "rastgele": 6.85
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 13.59,
+                  "rastgele": 7.48
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 15.52,
+                  "rastgele": 8.1
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 14.2,
+                  "rastgele": 8.72
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 14.07,
+                  "rastgele": 9.34
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 18.05,
+                  "rastgele": 9.97
+                },
+                {
+                  "pay": 0.2881,
+                  "qini": 17.06,
+                  "rastgele": 10.59
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 17.0,
+                  "rastgele": 11.21
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 15.1,
+                  "rastgele": 11.84
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 15.13,
+                  "rastgele": 12.46
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 15.17,
+                  "rastgele": 13.08
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 15.27,
+                  "rastgele": 13.7
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 16.18,
+                  "rastgele": 14.33
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 18.3,
+                  "rastgele": 14.95
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 20.45,
+                  "rastgele": 15.57
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 20.46,
+                  "rastgele": 16.2
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 18.57,
+                  "rastgele": 16.82
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 17.6,
+                  "rastgele": 17.44
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 18.73,
+                  "rastgele": 18.07
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 20.45,
+                  "rastgele": 18.69
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 19.43,
+                  "rastgele": 19.31
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 20.3,
+                  "rastgele": 19.93
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 21.25,
+                  "rastgele": 20.56
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 22.3,
+                  "rastgele": 21.18
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 23.25,
+                  "rastgele": 21.8
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 23.45,
+                  "rastgele": 22.43
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 23.47,
+                  "rastgele": 23.05
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 24.4,
+                  "rastgele": 23.67
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 27.41,
+                  "rastgele": 24.3
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 28.47,
+                  "rastgele": 24.92
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 28.68,
+                  "rastgele": 25.54
+                },
+                {
+                  "pay": 0.7119,
+                  "qini": 28.8,
+                  "rastgele": 26.16
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 30.82,
+                  "rastgele": 26.79
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 32.78,
+                  "rastgele": 27.41
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 37.65,
+                  "rastgele": 28.03
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 36.6,
+                  "rastgele": 28.65
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 36.57,
+                  "rastgele": 29.28
+                },
+                {
+                  "pay": 0.8136,
+                  "qini": 38.48,
+                  "rastgele": 29.9
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 36.52,
+                  "rastgele": 30.52
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 35.43,
+                  "rastgele": 31.15
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 32.37,
+                  "rastgele": 31.77
+                },
+                {
+                  "pay": 0.8813,
+                  "qini": 34.4,
+                  "rastgele": 32.39
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 35.51,
+                  "rastgele": 33.02
+                },
+                {
+                  "pay": 0.9153,
+                  "qini": 35.65,
+                  "rastgele": 33.64
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 37.65,
+                  "rastgele": 34.26
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 38.63,
+                  "rastgele": 34.88
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 38.57,
+                  "rastgele": 35.51
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 36.72,
+                  "rastgele": 36.13
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 36.75,
+                  "rastgele": 36.75
+                }
+              ]
+            },
+            "t_ogrenici": {
+              "qini_alan": 4.438475,
+              "egri_sonu": 36.75,
+              "ust_%10": 0.01299,
+              "ust_%30": 0.00533,
+              "ust_%50": 0.00476,
+              "alt_%30": 0.00271,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.0
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 2.98,
+                  "rastgele": 0.62
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 2.93,
+                  "rastgele": 1.25
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 6.83,
+                  "rastgele": 1.87
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 9.85,
+                  "rastgele": 2.49
+                },
+                {
+                  "pay": 0.0847,
+                  "qini": 10.62,
+                  "rastgele": 3.11
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 15.5,
+                  "rastgele": 3.74
+                },
+                {
+                  "pay": 0.1187,
+                  "qini": 13.44,
+                  "rastgele": 4.36
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 15.41,
+                  "rastgele": 4.98
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 13.28,
+                  "rastgele": 5.61
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": 12.48,
+                  "rastgele": 6.23
+                },
+                {
+                  "pay": 0.1864,
+                  "qini": 13.45,
+                  "rastgele": 6.85
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 11.43,
+                  "rastgele": 7.48
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 12.43,
+                  "rastgele": 8.1
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 13.41,
+                  "rastgele": 8.72
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 13.27,
+                  "rastgele": 9.34
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 14.39,
+                  "rastgele": 9.97
+                },
+                {
+                  "pay": 0.2881,
+                  "qini": 14.31,
+                  "rastgele": 10.59
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 17.28,
+                  "rastgele": 11.21
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 19.33,
+                  "rastgele": 11.84
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 19.32,
+                  "rastgele": 12.46
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 20.21,
+                  "rastgele": 13.08
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 21.4,
+                  "rastgele": 13.7
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 21.58,
+                  "rastgele": 14.33
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 21.39,
+                  "rastgele": 14.95
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 21.44,
+                  "rastgele": 15.57
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 22.57,
+                  "rastgele": 16.2
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 23.63,
+                  "rastgele": 16.82
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 23.79,
+                  "rastgele": 17.44
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 25.67,
+                  "rastgele": 18.07
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 25.71,
+                  "rastgele": 18.69
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 22.74,
+                  "rastgele": 19.31
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 24.7,
+                  "rastgele": 19.93
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 25.72,
+                  "rastgele": 20.56
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 24.57,
+                  "rastgele": 21.18
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 25.56,
+                  "rastgele": 21.8
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 25.68,
+                  "rastgele": 22.43
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 28.53,
+                  "rastgele": 23.05
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 29.46,
+                  "rastgele": 23.67
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 28.38,
+                  "rastgele": 24.3
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 28.55,
+                  "rastgele": 24.92
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 27.45,
+                  "rastgele": 25.54
+                },
+                {
+                  "pay": 0.7119,
+                  "qini": 28.42,
+                  "rastgele": 26.16
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 26.33,
+                  "rastgele": 26.79
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 26.34,
+                  "rastgele": 27.41
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 27.38,
+                  "rastgele": 28.03
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 30.47,
+                  "rastgele": 28.65
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 30.49,
+                  "rastgele": 29.28
+                },
+                {
+                  "pay": 0.8136,
+                  "qini": 30.47,
+                  "rastgele": 29.9
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 32.45,
+                  "rastgele": 30.52
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 33.6,
+                  "rastgele": 31.15
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 34.67,
+                  "rastgele": 31.77
+                },
+                {
+                  "pay": 0.8813,
+                  "qini": 37.51,
+                  "rastgele": 32.39
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 37.52,
+                  "rastgele": 33.02
+                },
+                {
+                  "pay": 0.9153,
+                  "qini": 37.55,
+                  "rastgele": 33.64
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 37.55,
+                  "rastgele": 34.26
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 36.74,
+                  "rastgele": 34.88
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 35.77,
+                  "rastgele": 35.51
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 34.85,
+                  "rastgele": 36.13
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 36.75,
+                  "rastgele": 36.75
+                }
+              ]
+            },
+            "sinif_donusumu": {
+              "qini_alan": 2.592529,
+              "egri_sonu": 36.75,
+              "ust_%10": 0.00748,
+              "ust_%30": 0.00407,
+              "ust_%50": 0.00403,
+              "alt_%30": 0.00182,
+              "egri": [
+                {
+                  "pay": 0.0,
+                  "qini": 0.0,
+                  "rastgele": 0.0
+                },
+                {
+                  "pay": 0.017,
+                  "qini": 2.04,
+                  "rastgele": 0.62
+                },
+                {
+                  "pay": 0.0339,
+                  "qini": 2.01,
+                  "rastgele": 1.25
+                },
+                {
+                  "pay": 0.0509,
+                  "qini": 3.01,
+                  "rastgele": 1.87
+                },
+                {
+                  "pay": 0.0678,
+                  "qini": 1.31,
+                  "rastgele": 2.49
+                },
+                {
+                  "pay": 0.0847,
+                  "qini": 6.02,
+                  "rastgele": 3.11
+                },
+                {
+                  "pay": 0.1017,
+                  "qini": 7.93,
+                  "rastgele": 3.74
+                },
+                {
+                  "pay": 0.1187,
+                  "qini": 5.99,
+                  "rastgele": 4.36
+                },
+                {
+                  "pay": 0.1356,
+                  "qini": 4.17,
+                  "rastgele": 4.98
+                },
+                {
+                  "pay": 0.1526,
+                  "qini": 2.98,
+                  "rastgele": 5.61
+                },
+                {
+                  "pay": 0.1695,
+                  "qini": -1.04,
+                  "rastgele": 6.23
+                },
+                {
+                  "pay": 0.1864,
+                  "qini": 0.09,
+                  "rastgele": 6.85
+                },
+                {
+                  "pay": 0.2034,
+                  "qini": 3.24,
+                  "rastgele": 7.48
+                },
+                {
+                  "pay": 0.2204,
+                  "qini": 4.03,
+                  "rastgele": 8.1
+                },
+                {
+                  "pay": 0.2373,
+                  "qini": 9.91,
+                  "rastgele": 8.72
+                },
+                {
+                  "pay": 0.2542,
+                  "qini": 13.01,
+                  "rastgele": 9.34
+                },
+                {
+                  "pay": 0.2712,
+                  "qini": 12.05,
+                  "rastgele": 9.97
+                },
+                {
+                  "pay": 0.2881,
+                  "qini": 12.01,
+                  "rastgele": 10.59
+                },
+                {
+                  "pay": 0.3051,
+                  "qini": 12.06,
+                  "rastgele": 11.21
+                },
+                {
+                  "pay": 0.3221,
+                  "qini": 15.08,
+                  "rastgele": 11.84
+                },
+                {
+                  "pay": 0.339,
+                  "qini": 16.98,
+                  "rastgele": 12.46
+                },
+                {
+                  "pay": 0.3559,
+                  "qini": 18.77,
+                  "rastgele": 13.08
+                },
+                {
+                  "pay": 0.3729,
+                  "qini": 20.85,
+                  "rastgele": 13.7
+                },
+                {
+                  "pay": 0.3898,
+                  "qini": 21.88,
+                  "rastgele": 14.33
+                },
+                {
+                  "pay": 0.4068,
+                  "qini": 22.8,
+                  "rastgele": 14.95
+                },
+                {
+                  "pay": 0.4237,
+                  "qini": 22.74,
+                  "rastgele": 15.57
+                },
+                {
+                  "pay": 0.4407,
+                  "qini": 23.76,
+                  "rastgele": 16.2
+                },
+                {
+                  "pay": 0.4576,
+                  "qini": 21.74,
+                  "rastgele": 16.82
+                },
+                {
+                  "pay": 0.4746,
+                  "qini": 21.68,
+                  "rastgele": 17.44
+                },
+                {
+                  "pay": 0.4915,
+                  "qini": 22.74,
+                  "rastgele": 18.07
+                },
+                {
+                  "pay": 0.5085,
+                  "qini": 22.6,
+                  "rastgele": 18.69
+                },
+                {
+                  "pay": 0.5254,
+                  "qini": 21.62,
+                  "rastgele": 19.31
+                },
+                {
+                  "pay": 0.5424,
+                  "qini": 21.8,
+                  "rastgele": 19.93
+                },
+                {
+                  "pay": 0.5593,
+                  "qini": 21.92,
+                  "rastgele": 20.56
+                },
+                {
+                  "pay": 0.5763,
+                  "qini": 22.9,
+                  "rastgele": 21.18
+                },
+                {
+                  "pay": 0.5932,
+                  "qini": 24.89,
+                  "rastgele": 21.8
+                },
+                {
+                  "pay": 0.6102,
+                  "qini": 25.93,
+                  "rastgele": 22.43
+                },
+                {
+                  "pay": 0.6271,
+                  "qini": 25.99,
+                  "rastgele": 23.05
+                },
+                {
+                  "pay": 0.6441,
+                  "qini": 26.99,
+                  "rastgele": 23.67
+                },
+                {
+                  "pay": 0.661,
+                  "qini": 29.06,
+                  "rastgele": 24.3
+                },
+                {
+                  "pay": 0.6779,
+                  "qini": 29.98,
+                  "rastgele": 24.92
+                },
+                {
+                  "pay": 0.6949,
+                  "qini": 29.9,
+                  "rastgele": 25.54
+                },
+                {
+                  "pay": 0.7119,
+                  "qini": 29.96,
+                  "rastgele": 26.16
+                },
+                {
+                  "pay": 0.7288,
+                  "qini": 30.99,
+                  "rastgele": 26.79
+                },
+                {
+                  "pay": 0.7458,
+                  "qini": 34.11,
+                  "rastgele": 27.41
+                },
+                {
+                  "pay": 0.7627,
+                  "qini": 32.15,
+                  "rastgele": 28.03
+                },
+                {
+                  "pay": 0.7796,
+                  "qini": 33.06,
+                  "rastgele": 28.65
+                },
+                {
+                  "pay": 0.7966,
+                  "qini": 36.0,
+                  "rastgele": 29.28
+                },
+                {
+                  "pay": 0.8136,
+                  "qini": 38.0,
+                  "rastgele": 29.9
+                },
+                {
+                  "pay": 0.8305,
+                  "qini": 36.94,
+                  "rastgele": 30.52
+                },
+                {
+                  "pay": 0.8474,
+                  "qini": 33.0,
+                  "rastgele": 31.15
+                },
+                {
+                  "pay": 0.8644,
+                  "qini": 33.83,
+                  "rastgele": 31.77
+                },
+                {
+                  "pay": 0.8813,
+                  "qini": 37.89,
+                  "rastgele": 32.39
+                },
+                {
+                  "pay": 0.8983,
+                  "qini": 37.94,
+                  "rastgele": 33.02
+                },
+                {
+                  "pay": 0.9153,
+                  "qini": 35.97,
+                  "rastgele": 33.64
+                },
+                {
+                  "pay": 0.9322,
+                  "qini": 34.83,
+                  "rastgele": 34.26
+                },
+                {
+                  "pay": 0.9491,
+                  "qini": 31.88,
+                  "rastgele": 34.88
+                },
+                {
+                  "pay": 0.9661,
+                  "qini": 32.83,
+                  "rastgele": 35.51
+                },
+                {
+                  "pay": 0.983,
+                  "qini": 34.79,
+                  "rastgele": 36.13
+                },
+                {
+                  "pay": 1.0,
+                  "qini": 36.75,
+                  "rastgele": 36.75
+                }
+              ]
+            }
+          },
+          "bos_dagilim": {
+            "ortalama": -0.00097,
+            "ss": 3.805924,
+            "%95_ust": 6.109331,
+            "yuzdelikler": [
+              -12.086736,
+              -6.35291,
+              -4.754871,
+              -3.917227,
+              -3.238037,
+              -2.550068,
+              -2.032701,
+              -1.45797,
+              -1.025292,
+              -0.498753,
+              -0.083991,
+              0.475032,
+              0.990629,
+              1.43251,
+              2.041397,
+              2.553082,
+              3.175971,
+              3.924249,
+              4.782834,
+              6.109331,
+              13.045005
+            ]
+          },
+          "heterojenlik_sinamasi": {
+            "yanit": {
+              "qini_alan": -0.790977,
+              "p_degeri": 0.5775,
+              "anlamli": false,
+              "bootstrap_ci95": [
+                -8.019486,
+                6.462308
+              ],
+              "ci_sifiri_iceriyor": true
+            },
+            "s_ogrenici": {
+              "qini_alan": 2.895716,
+              "p_degeri": 0.22,
+              "anlamli": false,
+              "bootstrap_ci95": [
+                -4.585989,
+                10.626088
+              ],
+              "ci_sifiri_iceriyor": true
+            },
+            "t_ogrenici": {
+              "qini_alan": 4.438475,
+              "p_degeri": 0.118,
+              "anlamli": false,
+              "bootstrap_ci95": [
+                -3.405401,
+                12.557452
+              ],
+              "ci_sifiri_iceriyor": true
+            },
+            "sinif_donusumu": {
+              "qini_alan": 2.592529,
+              "p_degeri": 0.2445,
+              "anlamli": false,
+              "bootstrap_ci95": [
+                -5.224961,
+                10.78106
+              ],
+              "ci_sifiri_iceriyor": true
+            }
+          },
+          "birincil_model": "t_ogrenici",
+          "birincil_sonuc": {
+            "qini_alan": 4.438475,
+            "p_degeri": 0.118,
+            "anlamli": false,
+            "bootstrap_ci95": [
+              -3.405401,
+              12.557452
+            ],
+            "ci_sifiri_iceriyor": true
+          },
+          "hicbir_model_anlamli_degil": true
+        }
+      }
+    }
+  }
+}

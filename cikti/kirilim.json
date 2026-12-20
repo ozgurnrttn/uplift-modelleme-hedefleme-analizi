@@ -1,0 +1,1018 @@
+{
+  "birincil": {
+    "kol": "Mens E-Mail",
+    "hedef": {
+      "visit": {
+        "dilimler": [
+          {
+            "dilim": 1,
+            "n": 2131,
+            "uplift": 0.11257,
+            "ci95": 0.03461,
+            "tedavi_oran": 0.27135,
+            "kontrol_oran": 0.15877
+          },
+          {
+            "dilim": 2,
+            "n": 2131,
+            "uplift": 0.08056,
+            "ci95": 0.03281,
+            "tedavi_oran": 0.22394,
+            "kontrol_oran": 0.14338
+          },
+          {
+            "dilim": 3,
+            "n": 2131,
+            "uplift": 0.06698,
+            "ci95": 0.0304,
+            "tedavi_oran": 0.18567,
+            "kontrol_oran": 0.11869
+          },
+          {
+            "dilim": 4,
+            "n": 2131,
+            "uplift": 0.03221,
+            "ci95": 0.0293,
+            "tedavi_oran": 0.1547,
+            "kontrol_oran": 0.12249
+          },
+          {
+            "dilim": 5,
+            "n": 2131,
+            "uplift": 0.08371,
+            "ci95": 0.02916,
+            "tedavi_oran": 0.18097,
+            "kontrol_oran": 0.09726
+          },
+          {
+            "dilim": 6,
+            "n": 2131,
+            "uplift": 0.08164,
+            "ci95": 0.02874,
+            "tedavi_oran": 0.17521,
+            "kontrol_oran": 0.09357
+          },
+          {
+            "dilim": 7,
+            "n": 2131,
+            "uplift": 0.08086,
+            "ci95": 0.02631,
+            "tedavi_oran": 0.14938,
+            "kontrol_oran": 0.06852
+          },
+          {
+            "dilim": 8,
+            "n": 2130,
+            "uplift": 0.0635,
+            "ci95": 0.02631,
+            "tedavi_oran": 0.14101,
+            "kontrol_oran": 0.07751
+          },
+          {
+            "dilim": 9,
+            "n": 2130,
+            "uplift": 0.09086,
+            "ci95": 0.02731,
+            "tedavi_oran": 0.1651,
+            "kontrol_oran": 0.07425
+          },
+          {
+            "dilim": 10,
+            "n": 2130,
+            "uplift": 0.07752,
+            "ci95": 0.02967,
+            "tedavi_oran": 0.18318,
+            "kontrol_oran": 0.10566
+          }
+        ],
+        "politika": [
+          {
+            "pay": 0.1,
+            "n": 2130,
+            "birim_uplift": 0.11243,
+            "toplam_artimsal": 239.5
+          },
+          {
+            "pay": 0.2,
+            "n": 4261,
+            "birim_uplift": 0.09695,
+            "toplam_artimsal": 413.1
+          },
+          {
+            "pay": 0.3,
+            "n": 6392,
+            "birim_uplift": 0.08652,
+            "toplam_artimsal": 553.1
+          },
+          {
+            "pay": 0.4,
+            "n": 8522,
+            "birim_uplift": 0.07227,
+            "toplam_artimsal": 615.9
+          },
+          {
+            "pay": 0.5,
+            "n": 10653,
+            "birim_uplift": 0.07462,
+            "toplam_artimsal": 794.9
+          },
+          {
+            "pay": 0.6,
+            "n": 12784,
+            "birim_uplift": 0.0756,
+            "toplam_artimsal": 966.4
+          },
+          {
+            "pay": 0.7,
+            "n": 14914,
+            "birim_uplift": 0.07647,
+            "toplam_artimsal": 1140.5
+          },
+          {
+            "pay": 0.8,
+            "n": 17045,
+            "birim_uplift": 0.0747,
+            "toplam_artimsal": 1273.2
+          },
+          {
+            "pay": 0.9,
+            "n": 19176,
+            "birim_uplift": 0.07647,
+            "toplam_artimsal": 1466.3
+          },
+          {
+            "pay": 1.0,
+            "n": 21307,
+            "birim_uplift": 0.07658,
+            "toplam_artimsal": 1631.7
+          }
+        ],
+        "profil": {
+          "recency": {
+            "ust_%20": 4.55,
+            "alt_%20": 5.917,
+            "fark_orani": 0.769
+          },
+          "history": {
+            "ust_%20": 320.29,
+            "alt_%20": 246.812,
+            "fark_orani": 1.298
+          },
+          "mens": {
+            "ust_%20": 0.691,
+            "alt_%20": 0.575,
+            "fark_orani": 1.201
+          },
+          "womens": {
+            "ust_%20": 0.672,
+            "alt_%20": 0.446,
+            "fark_orani": 1.506
+          },
+          "newbie": {
+            "ust_%20": 0.315,
+            "alt_%20": 0.626,
+            "fark_orani": 0.504
+          },
+          "zip_code": {
+            "ust_%20": {
+              "Rural": 0.142,
+              "Surburban": 0.364,
+              "Urban": 0.493
+            },
+            "alt_%20": {
+              "Rural": 0.255,
+              "Surburban": 0.418,
+              "Urban": 0.327
+            }
+          },
+          "channel": {
+            "ust_%20": {
+              "Multichannel": 0.126,
+              "Phone": 0.341,
+              "Web": 0.533
+            },
+            "alt_%20": {
+              "Multichannel": 0.193,
+              "Phone": 0.366,
+              "Web": 0.441
+            }
+          }
+        }
+      },
+      "conversion": {
+        "dilimler": [
+          {
+            "dilim": 1,
+            "n": 2131,
+            "uplift": 0.00182,
+            "ci95": 0.00932,
+            "tedavi_oran": 0.01311,
+            "kontrol_oran": 0.01129
+          },
+          {
+            "dilim": 2,
+            "n": 2131,
+            "uplift": 0.01103,
+            "ci95": 0.00724,
+            "tedavi_oran": 0.01294,
+            "kontrol_oran": 0.00191
+          },
+          {
+            "dilim": 3,
+            "n": 2131,
+            "uplift": 0.01234,
+            "ci95": 0.00795,
+            "tedavi_oran": 0.01529,
+            "kontrol_oran": 0.00294
+          },
+          {
+            "dilim": 4,
+            "n": 2131,
+            "uplift": 0.00829,
+            "ci95": 0.00795,
+            "tedavi_oran": 0.01302,
+            "kontrol_oran": 0.00473
+          },
+          {
+            "dilim": 5,
+            "n": 2131,
+            "uplift": 0.00279,
+            "ci95": 0.00937,
+            "tedavi_oran": 0.01365,
+            "kontrol_oran": 0.01086
+          },
+          {
+            "dilim": 6,
+            "n": 2131,
+            "uplift": 0.00557,
+            "ci95": 0.00578,
+            "tedavi_oran": 0.00746,
+            "kontrol_oran": 0.00189
+          },
+          {
+            "dilim": 7,
+            "n": 2131,
+            "uplift": 0.00255,
+            "ci95": 0.0074,
+            "tedavi_oran": 0.00884,
+            "kontrol_oran": 0.00629
+          },
+          {
+            "dilim": 8,
+            "n": 2130,
+            "uplift": 0.01387,
+            "ci95": 0.00908,
+            "tedavi_oran": 0.0186,
+            "kontrol_oran": 0.00474
+          },
+          {
+            "dilim": 9,
+            "n": 2130,
+            "uplift": 0.00445,
+            "ci95": 0.00786,
+            "tedavi_oran": 0.01076,
+            "kontrol_oran": 0.00632
+          },
+          {
+            "dilim": 10,
+            "n": 2130,
+            "uplift": 0.00665,
+            "ci95": 0.00924,
+            "tedavi_oran": 0.01541,
+            "kontrol_oran": 0.00876
+          }
+        ],
+        "politika": [
+          {
+            "pay": 0.1,
+            "n": 2130,
+            "birim_uplift": 0.00181,
+            "toplam_artimsal": 3.9
+          },
+          {
+            "pay": 0.2,
+            "n": 4261,
+            "birim_uplift": 0.0064,
+            "toplam_artimsal": 27.3
+          },
+          {
+            "pay": 0.3,
+            "n": 6392,
+            "birim_uplift": 0.00836,
+            "toplam_artimsal": 53.5
+          },
+          {
+            "pay": 0.4,
+            "n": 8522,
+            "birim_uplift": 0.00835,
+            "toplam_artimsal": 71.2
+          },
+          {
+            "pay": 0.5,
+            "n": 10653,
+            "birim_uplift": 0.00719,
+            "toplam_artimsal": 76.6
+          },
+          {
+            "pay": 0.6,
+            "n": 12784,
+            "birim_uplift": 0.00692,
+            "toplam_artimsal": 88.4
+          },
+          {
+            "pay": 0.7,
+            "n": 14914,
+            "birim_uplift": 0.00631,
+            "toplam_artimsal": 94.1
+          },
+          {
+            "pay": 0.8,
+            "n": 17045,
+            "birim_uplift": 0.00715,
+            "toplam_artimsal": 121.8
+          },
+          {
+            "pay": 0.9,
+            "n": 19176,
+            "birim_uplift": 0.00696,
+            "toplam_artimsal": 133.4
+          },
+          {
+            "pay": 1.0,
+            "n": 21307,
+            "birim_uplift": 0.00695,
+            "toplam_artimsal": 148.0
+          }
+        ],
+        "profil": {
+          "recency": {
+            "ust_%20": 5.396,
+            "alt_%20": 5.01,
+            "fark_orani": 1.077
+          },
+          "history": {
+            "ust_%20": 293.741,
+            "alt_%20": 297.053,
+            "fark_orani": 0.989
+          },
+          "mens": {
+            "ust_%20": 0.477,
+            "alt_%20": 0.632,
+            "fark_orani": 0.755
+          },
+          "womens": {
+            "ust_%20": 0.674,
+            "alt_%20": 0.501,
+            "fark_orani": 1.347
+          },
+          "newbie": {
+            "ust_%20": 0.533,
+            "alt_%20": 0.347,
+            "fark_orani": 1.538
+          },
+          "zip_code": {
+            "ust_%20": {
+              "Rural": 0.261,
+              "Surburban": 0.439,
+              "Urban": 0.3
+            },
+            "alt_%20": {
+              "Rural": 0.099,
+              "Surburban": 0.392,
+              "Urban": 0.509
+            }
+          },
+          "channel": {
+            "ust_%20": {
+              "Multichannel": 0.106,
+              "Phone": 0.314,
+              "Web": 0.581
+            },
+            "alt_%20": {
+              "Multichannel": 0.164,
+              "Phone": 0.602,
+              "Web": 0.234
+            }
+          }
+        }
+      }
+    }
+  },
+  "yineleme": {
+    "kol": "Womens E-Mail",
+    "hedef": {
+      "visit": {
+        "dilimler": [
+          {
+            "dilim": 1,
+            "n": 2135,
+            "uplift": 0.08079,
+            "ci95": 0.0301,
+            "tedavi_oran": 0.19074,
+            "kontrol_oran": 0.10995
+          },
+          {
+            "dilim": 2,
+            "n": 2135,
+            "uplift": 0.09603,
+            "ci95": 0.02968,
+            "tedavi_oran": 0.19205,
+            "kontrol_oran": 0.09601
+          },
+          {
+            "dilim": 3,
+            "n": 2135,
+            "uplift": 0.06331,
+            "ci95": 0.02912,
+            "tedavi_oran": 0.16932,
+            "kontrol_oran": 0.106
+          },
+          {
+            "dilim": 4,
+            "n": 2135,
+            "uplift": 0.05963,
+            "ci95": 0.02844,
+            "tedavi_oran": 0.16079,
+            "kontrol_oran": 0.10117
+          },
+          {
+            "dilim": 5,
+            "n": 2135,
+            "uplift": 0.0589,
+            "ci95": 0.02826,
+            "tedavi_oran": 0.15833,
+            "kontrol_oran": 0.09942
+          },
+          {
+            "dilim": 6,
+            "n": 2135,
+            "uplift": 0.02787,
+            "ci95": 0.02834,
+            "tedavi_oran": 0.14163,
+            "kontrol_oran": 0.11376
+          },
+          {
+            "dilim": 7,
+            "n": 2135,
+            "uplift": 0.02074,
+            "ci95": 0.02585,
+            "tedavi_oran": 0.11394,
+            "kontrol_oran": 0.0932
+          },
+          {
+            "dilim": 8,
+            "n": 2134,
+            "uplift": 0.00288,
+            "ci95": 0.02711,
+            "tedavi_oran": 0.11671,
+            "kontrol_oran": 0.11383
+          },
+          {
+            "dilim": 9,
+            "n": 2134,
+            "uplift": 0.01429,
+            "ci95": 0.02808,
+            "tedavi_oran": 0.13227,
+            "kontrol_oran": 0.11798
+          },
+          {
+            "dilim": 10,
+            "n": 2134,
+            "uplift": 0.02788,
+            "ci95": 0.02798,
+            "tedavi_oran": 0.13816,
+            "kontrol_oran": 0.11028
+          }
+        ],
+        "politika": [
+          {
+            "pay": 0.1,
+            "n": 2134,
+            "birim_uplift": 0.08068,
+            "toplam_artimsal": 172.2
+          },
+          {
+            "pay": 0.2,
+            "n": 4269,
+            "birim_uplift": 0.08851,
+            "toplam_artimsal": 377.8
+          },
+          {
+            "pay": 0.3,
+            "n": 6404,
+            "birim_uplift": 0.08014,
+            "toplam_artimsal": 513.2
+          },
+          {
+            "pay": 0.4,
+            "n": 8538,
+            "birim_uplift": 0.07484,
+            "toplam_artimsal": 639.0
+          },
+          {
+            "pay": 0.5,
+            "n": 10673,
+            "birim_uplift": 0.07151,
+            "toplam_artimsal": 763.2
+          },
+          {
+            "pay": 0.6,
+            "n": 12808,
+            "birim_uplift": 0.06432,
+            "toplam_artimsal": 823.8
+          },
+          {
+            "pay": 0.7,
+            "n": 14942,
+            "birim_uplift": 0.05815,
+            "toplam_artimsal": 868.9
+          },
+          {
+            "pay": 0.8,
+            "n": 17077,
+            "birim_uplift": 0.05137,
+            "toplam_artimsal": 877.3
+          },
+          {
+            "pay": 0.9,
+            "n": 19212,
+            "birim_uplift": 0.04714,
+            "toplam_artimsal": 905.6
+          },
+          {
+            "pay": 1.0,
+            "n": 21347,
+            "birim_uplift": 0.04523,
+            "toplam_artimsal": 965.4
+          }
+        ],
+        "profil": {
+          "recency": {
+            "ust_%20": 5.564,
+            "alt_%20": 5.291,
+            "fark_orani": 1.052
+          },
+          "history": {
+            "ust_%20": 254.551,
+            "alt_%20": 288.562,
+            "fark_orani": 0.882
+          },
+          "mens": {
+            "ust_%20": 0.208,
+            "alt_%20": 0.944,
+            "fark_orani": 0.22
+          },
+          "womens": {
+            "ust_%20": 0.967,
+            "alt_%20": 0.129,
+            "fark_orani": 7.502
+          },
+          "newbie": {
+            "ust_%20": 0.463,
+            "alt_%20": 0.563,
+            "fark_orani": 0.822
+          },
+          "zip_code": {
+            "ust_%20": {
+              "Rural": 0.138,
+              "Surburban": 0.473,
+              "Urban": 0.39
+            },
+            "alt_%20": {
+              "Rural": 0.23,
+              "Surburban": 0.406,
+              "Urban": 0.364
+            }
+          },
+          "channel": {
+            "ust_%20": {
+              "Multichannel": 0.111,
+              "Phone": 0.529,
+              "Web": 0.361
+            },
+            "alt_%20": {
+              "Multichannel": 0.188,
+              "Phone": 0.275,
+              "Web": 0.537
+            }
+          }
+        }
+      },
+      "conversion": {
+        "dilimler": [
+          {
+            "dilim": 1,
+            "n": 2135,
+            "uplift": 0.01299,
+            "ci95": 0.00889,
+            "tedavi_oran": 0.01791,
+            "kontrol_oran": 0.00491
+          },
+          {
+            "dilim": 2,
+            "n": 2135,
+            "uplift": -0.00262,
+            "ci95": 0.00837,
+            "tedavi_oran": 0.00851,
+            "kontrol_oran": 0.01113
+          },
+          {
+            "dilim": 3,
+            "n": 2135,
+            "uplift": 0.00547,
+            "ci95": 0.00729,
+            "tedavi_oran": 0.0102,
+            "kontrol_oran": 0.00473
+          },
+          {
+            "dilim": 4,
+            "n": 2135,
+            "uplift": 0.0038,
+            "ci95": 0.00581,
+            "tedavi_oran": 0.0066,
+            "kontrol_oran": 0.00279
+          },
+          {
+            "dilim": 5,
+            "n": 2135,
+            "uplift": 0.00376,
+            "ci95": 0.00519,
+            "tedavi_oran": 0.00563,
+            "kontrol_oran": 0.00187
+          },
+          {
+            "dilim": 6,
+            "n": 2135,
+            "uplift": 0.0009,
+            "ci95": 0.00607,
+            "tedavi_oran": 0.0056,
+            "kontrol_oran": 0.0047
+          },
+          {
+            "dilim": 7,
+            "n": 2135,
+            "uplift": 0.00172,
+            "ci95": 0.00684,
+            "tedavi_oran": 0.00741,
+            "kontrol_oran": 0.00569
+          },
+          {
+            "dilim": 8,
+            "n": 2134,
+            "uplift": 0.00205,
+            "ci95": 0.00819,
+            "tedavi_oran": 0.01041,
+            "kontrol_oran": 0.00836
+          },
+          {
+            "dilim": 9,
+            "n": 2134,
+            "uplift": 0.00659,
+            "ci95": 0.00798,
+            "tedavi_oran": 0.01221,
+            "kontrol_oran": 0.00561
+          },
+          {
+            "dilim": 10,
+            "n": 2134,
+            "uplift": -0.00049,
+            "ci95": 0.00838,
+            "tedavi_oran": 0.00959,
+            "kontrol_oran": 0.01008
+          }
+        ],
+        "politika": [
+          {
+            "pay": 0.1,
+            "n": 2134,
+            "birim_uplift": 0.01299,
+            "toplam_artimsal": 27.7
+          },
+          {
+            "pay": 0.2,
+            "n": 4269,
+            "birim_uplift": 0.00522,
+            "toplam_artimsal": 22.3
+          },
+          {
+            "pay": 0.3,
+            "n": 6404,
+            "birim_uplift": 0.00533,
+            "toplam_artimsal": 34.1
+          },
+          {
+            "pay": 0.4,
+            "n": 8538,
+            "birim_uplift": 0.00498,
+            "toplam_artimsal": 42.6
+          },
+          {
+            "pay": 0.5,
+            "n": 10673,
+            "birim_uplift": 0.00476,
+            "toplam_artimsal": 50.8
+          },
+          {
+            "pay": 0.6,
+            "n": 12808,
+            "birim_uplift": 0.00412,
+            "toplam_artimsal": 52.7
+          },
+          {
+            "pay": 0.7,
+            "n": 14942,
+            "birim_uplift": 0.00377,
+            "toplam_artimsal": 56.4
+          },
+          {
+            "pay": 0.8,
+            "n": 17077,
+            "birim_uplift": 0.00355,
+            "toplam_artimsal": 60.6
+          },
+          {
+            "pay": 0.9,
+            "n": 19212,
+            "birim_uplift": 0.00389,
+            "toplam_artimsal": 74.7
+          },
+          {
+            "pay": 1.0,
+            "n": 21347,
+            "birim_uplift": 0.00344,
+            "toplam_artimsal": 73.4
+          }
+        ],
+        "profil": {
+          "recency": {
+            "ust_%20": 5.628,
+            "alt_%20": 3.697,
+            "fark_orani": 1.522
+          },
+          "history": {
+            "ust_%20": 287.664,
+            "alt_%20": 303.489,
+            "fark_orani": 0.948
+          },
+          "mens": {
+            "ust_%20": 0.419,
+            "alt_%20": 0.586,
+            "fark_orani": 0.715
+          },
+          "womens": {
+            "ust_%20": 0.698,
+            "alt_%20": 0.562,
+            "fark_orani": 1.243
+          },
+          "newbie": {
+            "ust_%20": 0.606,
+            "alt_%20": 0.321,
+            "fark_orani": 1.885
+          },
+          "zip_code": {
+            "ust_%20": {
+              "Rural": 0.421,
+              "Surburban": 0.255,
+              "Urban": 0.324
+            },
+            "alt_%20": {
+              "Rural": 0.067,
+              "Surburban": 0.351,
+              "Urban": 0.582
+            }
+          },
+          "channel": {
+            "ust_%20": {
+              "Multichannel": 0.145,
+              "Phone": 0.376,
+              "Web": 0.48
+            },
+            "alt_%20": {
+              "Multichannel": 0.15,
+              "Phone": 0.387,
+              "Web": 0.463
+            }
+          }
+        }
+      }
+    }
+  },
+  "ham_kesitler": {
+    "Mens E-Mail": {
+      "recency": [
+        {
+          "band": "1-3 ay",
+          "n": 14907,
+          "uplift": 0.08498,
+          "ci95": 0.01227
+        },
+        {
+          "band": "4-6 ay",
+          "n": 9439,
+          "uplift": 0.0755,
+          "ci95": 0.01408
+        },
+        {
+          "band": "7-9 ay",
+          "n": 9387,
+          "uplift": 0.07037,
+          "ci95": 0.01294
+        },
+        {
+          "band": "10-12 ay",
+          "n": 8880,
+          "uplift": 0.07039,
+          "ci95": 0.01314
+        }
+      ],
+      "history": [
+        {
+          "band": "30–65 $",
+          "n": 10682,
+          "uplift": 0.0683,
+          "ci95": 0.01219
+        },
+        {
+          "band": "65–158 $",
+          "n": 10726,
+          "uplift": 0.07055,
+          "ci95": 0.01222
+        },
+        {
+          "band": "158–326 $",
+          "n": 10575,
+          "uplift": 0.07787,
+          "ci95": 0.01385
+        },
+        {
+          "band": "326–3346 $",
+          "n": 10636,
+          "uplift": 0.08934,
+          "ci95": 0.01455
+        }
+      ],
+      "newbie": [
+        {
+          "band": "0",
+          "n": 21232,
+          "uplift": 0.07783,
+          "ci95": 0.01011
+        },
+        {
+          "band": "1",
+          "n": 21381,
+          "uplift": 0.07531,
+          "ci95": 0.00854
+        }
+      ],
+      "channel": [
+        {
+          "band": "Multichannel",
+          "n": 5183,
+          "uplift": 0.08294,
+          "ci95": 0.02034
+        },
+        {
+          "band": "Phone",
+          "n": 18567,
+          "uplift": 0.0756,
+          "ci95": 0.00946
+        },
+        {
+          "band": "Web",
+          "n": 18863,
+          "uplift": 0.07556,
+          "ci95": 0.01031
+        }
+      ],
+      "zip_code": [
+        {
+          "band": "Rural",
+          "n": 6382,
+          "uplift": 0.0734,
+          "ci95": 0.01916
+        },
+        {
+          "band": "Surburban",
+          "n": 19126,
+          "uplift": 0.07434,
+          "ci95": 0.00967
+        },
+        {
+          "band": "Urban",
+          "n": 17105,
+          "uplift": 0.07964,
+          "ci95": 0.01022
+        }
+      ]
+    },
+    "Womens E-Mail": {
+      "recency": [
+        {
+          "band": "1-3 ay",
+          "n": 14924,
+          "uplift": 0.044,
+          "ci95": 0.01174
+        },
+        {
+          "band": "4-6 ay",
+          "n": 9519,
+          "uplift": 0.04047,
+          "ci95": 0.01331
+        },
+        {
+          "band": "7-9 ay",
+          "n": 9326,
+          "uplift": 0.05379,
+          "ci95": 0.01261
+        },
+        {
+          "band": "10-12 ay",
+          "n": 8924,
+          "uplift": 0.0435,
+          "ci95": 0.01245
+        }
+      ],
+      "history": [
+        {
+          "band": "30–65 $",
+          "n": 10597,
+          "uplift": 0.04499,
+          "ci95": 0.01175
+        },
+        {
+          "band": "65–158 $",
+          "n": 10717,
+          "uplift": 0.0458,
+          "ci95": 0.01169
+        },
+        {
+          "band": "158–326 $",
+          "n": 10697,
+          "uplift": 0.03915,
+          "ci95": 0.0131
+        },
+        {
+          "band": "326–3346 $",
+          "n": 10685,
+          "uplift": 0.0498,
+          "ci95": 0.01392
+        }
+      ],
+      "newbie": [
+        {
+          "band": "0",
+          "n": 21235,
+          "uplift": 0.04012,
+          "ci95": 0.00969
+        },
+        {
+          "band": "1",
+          "n": 21458,
+          "uplift": 0.05042,
+          "ci95": 0.00814
+        }
+      ],
+      "channel": [
+        {
+          "band": "Multichannel",
+          "n": 5185,
+          "uplift": 0.0471,
+          "ci95": 0.01952
+        },
+        {
+          "band": "Phone",
+          "n": 18781,
+          "uplift": 0.04463,
+          "ci95": 0.0089
+        },
+        {
+          "band": "Web",
+          "n": 18727,
+          "uplift": 0.04568,
+          "ci95": 0.00997
+        }
+      ],
+      "zip_code": [
+        {
+          "band": "Rural",
+          "n": 6320,
+          "uplift": 0.02909,
+          "ci95": 0.01842
+        },
+        {
+          "band": "Surburban",
+          "n": 19275,
+          "uplift": 0.04886,
+          "ci95": 0.00926
+        },
+        {
+          "band": "Urban",
+          "n": 17098,
+          "uplift": 0.04694,
+          "ci95": 0.00973
+        }
+      ]
+    }
+  }
+}
