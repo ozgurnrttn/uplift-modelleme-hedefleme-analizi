@@ -46,7 +46,7 @@ seçilirdi.
 | En düşük %30 | +7,77 puan | **+1,50 puan** |
 | Heterojenlik p (T-öğrenici) | 0,43 | **0,0000** |
 
-**Kadın e-postasında alt yarı sıfıra iniyor.** On dilimin ilk beşi anlamlı pozitif, son
+**Kadın e-postasında etki alt yarıda belirgin biçimde azalıyor: son beş dilim tek tek sıfırdan ayırt edilemiyor, ama alt yarıya toplu bakıldığında etki küçük ve pozitif (+1,87 ± 1,23 puan).** On dilimin ilk beşi anlamlı pozitif, son
 beşi sıfırdan ayırt edilemiyor. Müşterilerin yarısına göndermek toplam etkinin **%79'unu**
 koruyor.
 

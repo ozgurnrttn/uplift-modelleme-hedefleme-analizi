@@ -104,7 +104,7 @@ e-postasının ortalama etkisi kadınınkinin yaklaşık iki katı
 ({pt(E['Mens E-Mail']['visit']['fark'],1)} ↔ {pt(E['Womens E-Mail']['visit']['fark'],1)}),
 ama hedeflenecek heterojenlik <em>yalnızca kadın e-postasında</em> var. İkisi birbirinden
 bağımsız özellikler.</p>
-<p><strong>2 · Kadın e-postasında alt yarı sıfıra iniyor.</strong> Tahmini uplift'e göre
+<p><strong>2 · Kadın e-postasında etki alt yarıda belirgin biçimde azalıyor: son beş dilim tek tek sıfırdan ayırt edilemiyor, ama alt yarıya toplu bakıldığında etki küçük ve pozitif (+1,87 ± 1,23 puan).</strong> Tahmini uplift'e göre
 sıralanan on dilimin ilk beşi anlamlı pozitif, son {ANLAMSIZ_Y} dilim sıfırdan ayırt
 edilemiyor. Müşterilerin yarısına göndermek toplam etkinin {yz(YARI_PAY,0)}'ini koruyor.</p>
 <p><strong>3 · Dönüşümde hiçbir şey bulunamıyor.</strong> Her iki kolda da dönüşüm için
