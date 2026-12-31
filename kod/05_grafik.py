@@ -174,7 +174,7 @@ def g_dilim():
                   9.5, TXT2))
     p.append(yazi(52, y1 + 70,
                   "Erkek e-postasında dilimler düz: hedeflenecek bir şey yok. Kadın "
-                  "e-postasında alt yarı sıfıra iniyor.", 9.5, TXT))
+                  "e-postasında etki alt dilimlerde belirgin zayıflıyor.", 9.5, TXT))
     return svg(W, y1 + 84, "".join(p), "Tahmini uplift dilimlerinde gerçekleşen uplift")
 
 
