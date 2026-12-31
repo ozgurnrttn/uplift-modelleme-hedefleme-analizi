@@ -17,10 +17,12 @@ ne zaman işe yaradığını ölçen vaka çalışması. Ana çıktı tek dosyal
 
 | | |
 |---|---|
-| **Sorun** | Bir kampanyanın ortalamada işe yaradığını bilmek, kime gönderileceğini bilmek değildir. Etki herkese eşit dağılmışsa hedefleme hiçbir şey kazandırmaz. İki e-posta kampanyasında hedeflenebilir heterojenlik olup olmadığını ayrı ayrı ölçmek. |
-| **Yaklaşım** | Dört yöntem (yanıt tabanı, S-öğrenici, T-öğrenici, sınıf dönüşümü) ayrı eğitim/test bölünmesinde Qini ile değerlendirildi. Asıl katkı değerlendirmenin kendisinde: tahminlerin sırası 2 000 kez rastgele karıştırılıp "bu veride rastgele bir sıralama ne kadar iyi görünür" dağılımı çıkarıldı ve model ona karşı sınandı. Birincil model önceden belirlendi, test sonucuna bakılarak seçilmedi. |
-| **Bulgu** | Her iki e-posta da ziyareti anlamlı artırıyor (erkek +7,7 puan, kadın +4,5 puan). Ama hedeflenebilir heterojenlik **yalnızca kadın e-postasında** var (p < 0,0005, dört yöntemin dördünde de); erkek e-postasında üç uplift modeli de rastgele sıralamayı geçemiyor (p = 0,43). Ortalama etkisi iki kat büyük olan kampanya, hedeflenemeyen olan. Dönüşümde her iki kolda da hiçbir şey bulunamıyor. |
-| **Önerilen aksiyon** | Kadın e-postasında listeyi yarıya indirmek — toplam etkinin %79'u korunuyor, gönderi başına uplift +4,52 puandan +7,15 puana çıkıyor. Erkek e-postasında hedefleme altyapısına yatırım yapmamak. Dönüşüm hedeflemesi için daha büyük bir deney kurmak. |
+| **Sorun** | Bir kampanyanın ortalamada işe yaradığını bilmek, kime gönderileceğini bilmek değildir. Etki herkese eşit dağılmışsa hedefleme bir şey kazandırmaz. İki e-posta kampanyasında hedeflenecek bir fark olup olmadığını ayrı ayrı ölçmek. |
+| **Yaklaşım** | Rastgeleleştirilmiş deneyde dört yöntemi ayrı eğitim ve test bölünmesinde Qini ile değerlendirdim. Sonra tahminlerin sırasını 2.000 kez rastgele karıştırıp modeli şansın üretebildiği dağılıma karşı sınadım. Birincil modeli test sonucuna bakmadan belirledim. |
+| **Bulgu** | İki e-posta da ziyareti artırıyor (erkek ürünleri +7,7 puan, kadın ürünleri +4,5 puan). Hedeflenebilir fark yalnızca kadın ürünleri e-postasında gösterilebiliyor (p < 0,0005, dört yöntemde de). Erkek ürünleri e-postasında üç uplift modeli de rastgele sıralamayı geçemiyor. Dönüşümde iki kolda da fark bulunamıyor. |
+| **Önerilen aksiyon** | Kadın ürünleri e-postasını tahmini etkisi yüksek yarıya göndermek: toplam etkinin %79'u korunuyor, gönderi başına etki +4,52 puandan +7,15 puana çıkıyor. Erkek ürünleri e-postasında hedefleme altyapısına yatırım yapmamak. Dönüşüm hedeflemesi için daha büyük bir deney kurmak. |
+
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/uplift-modelleme-hedefleme-analizi](https://ozgurnurettinozturk.com/uplift-modelleme-hedefleme-analizi)
 <!-- /ozet -->
 
 ## Rapor ne yapıyor
