@@ -22,7 +22,7 @@ ne zaman işe yaradığını ölçen vaka çalışması. Ana çıktı tek dosyal
 | **Bulgu** | İki e-posta da ziyareti artırıyor (erkek ürünleri +7,7 puan, kadın ürünleri +4,5 puan). Hedeflenebilir fark yalnızca kadın ürünleri e-postasında gösterilebiliyor (p < 0,0005, dört yöntemde de). Erkek ürünleri e-postasında üç uplift modeli de rastgele sıralamayı geçemiyor. Dönüşümde iki kolda da fark bulunamıyor. |
 | **Önerilen aksiyon** | Kadın ürünleri e-postasını tahmini etkisi yüksek yarıya göndermek: toplam etkinin %79'u korunuyor, gönderi başına etki +4,52 puandan +7,15 puana çıkıyor. Erkek ürünleri e-postasında hedefleme altyapısına yatırım yapmamak. Dönüşüm hedeflemesi için daha büyük bir deney kurmak. |
 
-Ayrıntılı anlatım: [ozgurnurettinozturk.com/uplift-modelleme-hedefleme-analizi](https://ozgurnurettinozturk.com/uplift-modelleme-hedefleme-analizi)
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/uplift-modelleme-hedefleme-analizi](https://ozgurnurettinozturk.com/projeler/uplift-modelleme-hedefleme-analizi)
 <!-- /ozet -->
 
 ## Rapor ne yapıyor
